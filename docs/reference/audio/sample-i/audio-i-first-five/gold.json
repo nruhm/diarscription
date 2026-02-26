@@ -1,0 +1,5931 @@
+[
+    {
+        "token": "Yesterday,",
+        "id": 0,
+        "speaker": 0,
+        "start": 0.3,
+        "end": 1.06
+    },
+    {
+        "token": "and",
+        "id": 1,
+        "speaker": 0,
+        "start": 1.32,
+        "end": 1.53
+    },
+    {
+        "token": "it's",
+        "id": 2,
+        "speaker": 0,
+        "start": 1.63,
+        "end": 2.07
+    },
+    {
+        "token": "kind",
+        "id": 3,
+        "speaker": 0,
+        "start": 2.09,
+        "end": 2.17
+    },
+    {
+        "token": "of",
+        "id": 4,
+        "speaker": 0,
+        "start": 2.19,
+        "end": 2.23
+    },
+    {
+        "token": "today,",
+        "id": 5,
+        "speaker": 0,
+        "start": 2.25,
+        "end": 2.45
+    },
+    {
+        "token": "talking",
+        "id": 6,
+        "speaker": 0,
+        "start": 2.47,
+        "end": 2.73
+    },
+    {
+        "token": "to",
+        "id": 7,
+        "speaker": 0,
+        "start": 2.85,
+        "end": 2.99
+    },
+    {
+        "token": "you",
+        "id": 8,
+        "speaker": 0,
+        "start": 3.63,
+        "end": 3.69
+    },
+    {
+        "token": "guys",
+        "id": 9,
+        "speaker": 0,
+        "start": 3.71,
+        "end": 3.79
+    },
+    {
+        "token": "about",
+        "id": 10,
+        "speaker": 0,
+        "start": 3.86,
+        "end": 3.96
+    },
+    {
+        "token": "it",
+        "id": 11,
+        "speaker": 0,
+        "start": 3.98,
+        "end": 4.02
+    },
+    {
+        "token": "now,",
+        "id": 12,
+        "speaker": 0,
+        "start": 4.04,
+        "end": 4.12
+    },
+    {
+        "token": "where",
+        "id": 13,
+        "speaker": 0,
+        "start": 4.14,
+        "end": 4.44
+    },
+    {
+        "token": "we",
+        "id": 14,
+        "speaker": 0,
+        "start": 4.46,
+        "end": 4.5
+    },
+    {
+        "token": "put",
+        "id": 15,
+        "speaker": 0,
+        "start": 4.52,
+        "end": 4.58
+    },
+    {
+        "token": "everything",
+        "id": 16,
+        "speaker": 0,
+        "start": 4.6,
+        "end": 4.8
+    },
+    {
+        "token": "that",
+        "id": 17,
+        "speaker": 0,
+        "start": 5.14,
+        "end": 5.26
+    },
+    {
+        "token": "we",
+        "id": 18,
+        "speaker": 0,
+        "start": 5.3,
+        "end": 5.46
+    },
+    {
+        "token": "think",
+        "id": 19,
+        "speaker": 0,
+        "start": 5.52,
+        "end": 5.84
+    },
+    {
+        "token": "will",
+        "id": 20,
+        "speaker": 0,
+        "start": 5.86,
+        "end": 5.94
+    },
+    {
+        "token": "fit",
+        "id": 21,
+        "speaker": 0,
+        "start": 5.96,
+        "end": 6.14
+    },
+    {
+        "token": "into.",
+        "id": 22,
+        "speaker": 0,
+        "start": 6.33,
+        "end": 6.87
+    },
+    {
+        "token": "you",
+        "id": 23,
+        "speaker": 0,
+        "start": 6.97,
+        "end": 7.24
+    },
+    {
+        "token": "know",
+        "id": 24,
+        "speaker": 0,
+        "start": 7.29,
+        "end": 7.55
+    },
+    {
+        "token": "the",
+        "id": 25,
+        "speaker": 0,
+        "start": 7.6,
+        "end": 7.78
+    },
+    {
+        "token": "time",
+        "id": 26,
+        "speaker": 0,
+        "start": 7.92,
+        "end": 8.19
+    },
+    {
+        "token": "that",
+        "id": 27,
+        "speaker": 0,
+        "start": 8.24,
+        "end": 8.48
+    },
+    {
+        "token": "we",
+        "id": 28,
+        "speaker": 0,
+        "start": 8.55,
+        "end": 8.72
+    },
+    {
+        "token": "have",
+        "id": 29,
+        "speaker": 0,
+        "start": 8.87,
+        "end": 9.12
+    },
+    {
+        "token": "available",
+        "id": 30,
+        "speaker": 0,
+        "start": 9.19,
+        "end": 9.46
+    },
+    {
+        "token": "for",
+        "id": 31,
+        "speaker": 0,
+        "start": 9.5,
+        "end": 9.72
+    },
+    {
+        "token": "it",
+        "id": 32,
+        "speaker": 0,
+        "start": 9.82,
+        "end": 9.96
+    },
+    {
+        "token": "the",
+        "id": 33,
+        "speaker": 0,
+        "start": 10.14,
+        "end": 10.32
+    },
+    {
+        "token": "sprint",
+        "id": 34,
+        "speaker": 0,
+        "start": 10.45,
+        "end": 10.86
+    },
+    {
+        "token": "And",
+        "id": 35,
+        "speaker": 0,
+        "start": 11.26,
+        "end": 11.34
+    },
+    {
+        "token": "so",
+        "id": 36,
+        "speaker": 0,
+        "start": 11.38,
+        "end": 11.47
+    },
+    {
+        "token": "then",
+        "id": 37,
+        "speaker": 0,
+        "start": 11.52,
+        "end": 11.78
+    },
+    {
+        "token": "then",
+        "id": 38,
+        "speaker": 0,
+        "start": 12.16,
+        "end": 12.42
+    },
+    {
+        "token": "two",
+        "id": 39,
+        "speaker": 0,
+        "start": 12.52,
+        "end": 12.71
+    },
+    {
+        "token": "weeks",
+        "id": 40,
+        "speaker": 0,
+        "start": 12.79,
+        "end": 13.12
+    },
+    {
+        "token": "actually",
+        "id": 41,
+        "speaker": 0,
+        "start": 13.21,
+        "end": 13.46
+    },
+    {
+        "token": "developing",
+        "id": 42,
+        "speaker": 0,
+        "start": 13.51,
+        "end": 13.98
+    },
+    {
+        "token": "the",
+        "id": 43,
+        "speaker": 0,
+        "start": 14.06,
+        "end": 14.12
+    },
+    {
+        "token": "sprint",
+        "id": 44,
+        "speaker": 0,
+        "start": 14.15,
+        "end": 14.58
+    },
+    {
+        "token": "and",
+        "id": 45,
+        "speaker": 0,
+        "start": 15.04,
+        "end": 15.22
+    },
+    {
+        "token": "then",
+        "id": 46,
+        "speaker": 0,
+        "start": 15.29,
+        "end": 15.54
+    },
+    {
+        "token": "we'll",
+        "id": 47,
+        "speaker": 0,
+        "start": 15.83,
+        "end": 15.9
+    },
+    {
+        "token": "have",
+        "id": 48,
+        "speaker": 0,
+        "start": 15.93,
+        "end": 16.14
+    },
+    {
+        "token": "one",
+        "id": 49,
+        "speaker": 0,
+        "start": 16.2,
+        "end": 16.38
+    },
+    {
+        "token": "week",
+        "id": 50,
+        "speaker": 0,
+        "start": 16.45,
+        "end": 16.57
+    },
+    {
+        "token": "uh",
+        "id": 51,
+        "speaker": 0,
+        "start": 16.61,
+        "end": 16.7
+    },
+    {
+        "token": "afterwards",
+        "id": 52,
+        "speaker": 0,
+        "start": 16.74,
+        "end": 17.3
+    },
+    {
+        "token": "where",
+        "id": 53,
+        "speaker": 0,
+        "start": 17.42,
+        "end": 17.72
+    },
+    {
+        "token": "you",
+        "id": 54,
+        "speaker": 0,
+        "start": 18.01,
+        "end": 18.14
+    },
+    {
+        "token": "know",
+        "id": 55,
+        "speaker": 0,
+        "start": 18.19,
+        "end": 18.44
+    },
+    {
+        "token": "testing",
+        "id": 56,
+        "speaker": 0,
+        "start": 18.64,
+        "end": 18.96
+    },
+    {
+        "token": "can",
+        "id": 57,
+        "speaker": 0,
+        "start": 19.09,
+        "end": 19.15
+    },
+    {
+        "token": "be",
+        "id": 58,
+        "speaker": 0,
+        "start": 19.18,
+        "end": 19.34
+    },
+    {
+        "token": "hammering",
+        "id": 59,
+        "speaker": 0,
+        "start": 19.41,
+        "end": 19.72
+    },
+    {
+        "token": "it",
+        "id": 60,
+        "speaker": 0,
+        "start": 19.77,
+        "end": 19.9
+    },
+    {
+        "token": "and",
+        "id": 61,
+        "speaker": 0,
+        "start": 20.04,
+        "end": 20.18
+    },
+    {
+        "token": "we'll",
+        "id": 62,
+        "speaker": 0,
+        "start": 20.35,
+        "end": 20.41
+    },
+    {
+        "token": "be",
+        "id": 63,
+        "speaker": 0,
+        "start": 20.44,
+        "end": 20.58
+    },
+    {
+        "token": "going",
+        "id": 64,
+        "speaker": 0,
+        "start": 20.65,
+        "end": 20.84
+    },
+    {
+        "token": "back",
+        "id": 65,
+        "speaker": 0,
+        "start": 20.89,
+        "end": 21.04
+    },
+    {
+        "token": "and",
+        "id": 66,
+        "speaker": 0,
+        "start": 21.08,
+        "end": 21.2
+    },
+    {
+        "token": "forth",
+        "id": 67,
+        "speaker": 0,
+        "start": 21.25,
+        "end": 21.39
+    },
+    {
+        "token": "with",
+        "id": 68,
+        "speaker": 0,
+        "start": 21.43,
+        "end": 21.64
+    },
+    {
+        "token": "them",
+        "id": 69,
+        "speaker": 0,
+        "start": 21.71,
+        "end": 21.82
+    },
+    {
+        "token": "to",
+        "id": 70,
+        "speaker": 0,
+        "start": 21.85,
+        "end": 21.9
+    },
+    {
+        "token": "make",
+        "id": 71,
+        "speaker": 0,
+        "start": 21.93,
+        "end": 22.18
+    },
+    {
+        "token": "sure",
+        "id": 72,
+        "speaker": 0,
+        "start": 22.24,
+        "end": 22.34
+    },
+    {
+        "token": "everything's",
+        "id": 73,
+        "speaker": 0,
+        "start": 22.38,
+        "end": 22.7
+    },
+    {
+        "token": "right",
+        "id": 74,
+        "speaker": 0,
+        "start": 22.75,
+        "end": 23.08
+    },
+    {
+        "token": "And",
+        "id": 75,
+        "speaker": 0,
+        "start": 23.5,
+        "end": 23.58
+    },
+    {
+        "token": "then",
+        "id": 76,
+        "speaker": 0,
+        "start": 23.63,
+        "end": 23.69
+    },
+    {
+        "token": "once",
+        "id": 77,
+        "speaker": 0,
+        "start": 23.72,
+        "end": 23.82
+    },
+    {
+        "token": "that",
+        "id": 78,
+        "speaker": 0,
+        "start": 23.85,
+        "end": 24.06
+    },
+    {
+        "token": "one",
+        "id": 79,
+        "speaker": 0,
+        "start": 24.12,
+        "end": 24.18
+    },
+    {
+        "token": "week",
+        "id": 80,
+        "speaker": 0,
+        "start": 24.21,
+        "end": 24.38
+    },
+    {
+        "token": "hardening",
+        "id": 81,
+        "speaker": 0,
+        "start": 24.44,
+        "end": 24.66
+    },
+    {
+        "token": "sprint",
+        "id": 82,
+        "speaker": 0,
+        "start": 24.71,
+        "end": 24.9
+    },
+    {
+        "token": "is",
+        "id": 83,
+        "speaker": 0,
+        "start": 24.94,
+        "end": 25.02
+    },
+    {
+        "token": "over",
+        "id": 84,
+        "speaker": 0,
+        "start": 25.07,
+        "end": 25.42
+    },
+    {
+        "token": "we'll",
+        "id": 85,
+        "speaker": 0,
+        "start": 25.88,
+        "end": 26.04
+    },
+    {
+        "token": "release",
+        "id": 86,
+        "speaker": 0,
+        "start": 26.11,
+        "end": 26.42
+    },
+    {
+        "token": "it",
+        "id": 87,
+        "speaker": 0,
+        "start": 26.47,
+        "end": 26.6
+    },
+    {
+        "token": "Um",
+        "id": 88,
+        "speaker": 0,
+        "start": 27.11,
+        "end": 27.42
+    },
+    {
+        "token": "and",
+        "id": 89,
+        "speaker": 0,
+        "start": 28.1,
+        "end": 28.2
+    },
+    {
+        "token": "so",
+        "id": 90,
+        "speaker": 0,
+        "start": 28.24,
+        "end": 28.46
+    },
+    {
+        "token": "the",
+        "id": 91,
+        "speaker": 0,
+        "start": 29.51,
+        "end": 29.6
+    },
+    {
+        "token": "way",
+        "id": 92,
+        "speaker": 0,
+        "start": 29.65,
+        "end": 29.88
+    },
+    {
+        "token": "it",
+        "id": 93,
+        "speaker": 0,
+        "start": 29.95,
+        "end": 30.04
+    },
+    {
+        "token": "works",
+        "id": 94,
+        "speaker": 0,
+        "start": 30.09,
+        "end": 30.38
+    },
+    {
+        "token": "is,",
+        "id": 95,
+        "speaker": 0,
+        "start": 30.45,
+        "end": 30.62
+    },
+    {
+        "token": "um",
+        "id": 96,
+        "speaker": 0,
+        "start": 31.11,
+        "end": 31.38
+    },
+    {
+        "token": "I",
+        "id": 97,
+        "speaker": 0,
+        "start": 32.03,
+        "end": 32.12
+    },
+    {
+        "token": "think,",
+        "id": 98,
+        "speaker": 0,
+        "start": 32.18,
+        "end": 32.52
+    },
+    {
+        "token": "which",
+        "id": 99,
+        "speaker": 0,
+        "start": 33.27,
+        "end": 33.58
+    },
+    {
+        "token": "Krishna",
+        "id": 100,
+        "speaker": 0,
+        "start": 34.89,
+        "end": 35.04
+    },
+    {
+        "token": "will",
+        "id": 101,
+        "speaker": 0,
+        "start": 35.13,
+        "end": 35.21
+    },
+    {
+        "token": "be",
+        "id": 102,
+        "speaker": 0,
+        "start": 35.25,
+        "end": 35.31
+    },
+    {
+        "token": "able",
+        "id": 103,
+        "speaker": 0,
+        "start": 35.36,
+        "end": 35.39
+    },
+    {
+        "token": "to",
+        "id": 104,
+        "speaker": 0,
+        "start": 35.42,
+        "end": 35.44
+    },
+    {
+        "token": "answer",
+        "id": 105,
+        "speaker": 0,
+        "start": 35.46,
+        "end": 35.69
+    },
+    {
+        "token": "this",
+        "id": 106,
+        "speaker": 0,
+        "start": 35.75,
+        "end": 35.82
+    },
+    {
+        "token": "for",
+        "id": 107,
+        "speaker": 0,
+        "start": 35.89,
+        "end": 35.9
+    },
+    {
+        "token": "me.",
+        "id": 108,
+        "speaker": 0,
+        "start": 35.91,
+        "end": 36.1
+    },
+    {
+        "token": "But",
+        "id": 109,
+        "speaker": 0,
+        "start": 36.18,
+        "end": 36.23
+    },
+    {
+        "token": "I",
+        "id": 110,
+        "speaker": 0,
+        "start": 36.27,
+        "end": 36.3
+    },
+    {
+        "token": "think",
+        "id": 111,
+        "speaker": 0,
+        "start": 36.31,
+        "end": 36.39
+    },
+    {
+        "token": "there",
+        "id": 112,
+        "speaker": 0,
+        "start": 36.41,
+        "end": 36.45
+    },
+    {
+        "token": "will",
+        "id": 113,
+        "speaker": 0,
+        "start": 36.48,
+        "end": 36.51
+    },
+    {
+        "token": "be",
+        "id": 114,
+        "speaker": 0,
+        "start": 36.53,
+        "end": 36.63
+    },
+    {
+        "token": "like",
+        "id": 115,
+        "speaker": 0,
+        "start": 36.7,
+        "end": 36.78
+    },
+    {
+        "token": "some",
+        "id": 116,
+        "speaker": 0,
+        "start": 36.83,
+        "end": 36.91
+    },
+    {
+        "token": "overlap",
+        "id": 117,
+        "speaker": 0,
+        "start": 36.99,
+        "end": 37.37
+    },
+    {
+        "token": "between",
+        "id": 118,
+        "speaker": 0,
+        "start": 37.55,
+        "end": 37.77
+    },
+    {
+        "token": "like",
+        "id": 119,
+        "speaker": 0,
+        "start": 37.82,
+        "end": 37.91
+    },
+    {
+        "token": "the",
+        "id": 120,
+        "speaker": 0,
+        "start": 38.09,
+        "end": 38.13
+    },
+    {
+        "token": "hardening",
+        "id": 121,
+        "speaker": 0,
+        "start": 38.22,
+        "end": 38.69
+    },
+    {
+        "token": "and",
+        "id": 122,
+        "speaker": 0,
+        "start": 38.71,
+        "end": 38.87
+    },
+    {
+        "token": "like",
+        "id": 123,
+        "speaker": 0,
+        "start": 39.21,
+        "end": 39.32
+    },
+    {
+        "token": "the",
+        "id": 124,
+        "speaker": 0,
+        "start": 39.35,
+        "end": 39.41
+    },
+    {
+        "token": "next",
+        "id": 125,
+        "speaker": 0,
+        "start": 39.44,
+        "end": 39.53
+    },
+    {
+        "token": "sprint.",
+        "id": 126,
+        "speaker": 0,
+        "start": 39.58,
+        "end": 39.92
+    },
+    {
+        "token": "Like",
+        "id": 127,
+        "speaker": 0,
+        "start": 40.39,
+        "end": 40.47
+    },
+    {
+        "token": "We",
+        "id": 128,
+        "speaker": 0,
+        "start": 40.52,
+        "end": 40.61
+    },
+    {
+        "token": "might",
+        "id": 129,
+        "speaker": 0,
+        "start": 40.66,
+        "end": 40.72
+    },
+    {
+        "token": "go",
+        "id": 130,
+        "speaker": 0,
+        "start": 40.76,
+        "end": 40.86
+    },
+    {
+        "token": "ahead",
+        "id": 131,
+        "speaker": 0,
+        "start": 40.88,
+        "end": 41.0
+    },
+    {
+        "token": "and",
+        "id": 132,
+        "speaker": 0,
+        "start": 41.02,
+        "end": 41.1
+    },
+    {
+        "token": "start",
+        "id": 133,
+        "speaker": 0,
+        "start": 41.12,
+        "end": 41.34
+    },
+    {
+        "token": "working",
+        "id": 134,
+        "speaker": 0,
+        "start": 41.38,
+        "end": 41.62
+    },
+    {
+        "token": "on",
+        "id": 135,
+        "speaker": 0,
+        "start": 41.66,
+        "end": 41.72
+    },
+    {
+        "token": "the",
+        "id": 136,
+        "speaker": 0,
+        "start": 41.76,
+        "end": 41.82
+    },
+    {
+        "token": "next",
+        "id": 137,
+        "speaker": 0,
+        "start": 41.84,
+        "end": 42.04
+    },
+    {
+        "token": "sprint",
+        "id": 138,
+        "speaker": 0,
+        "start": 42.1,
+        "end": 42.36
+    },
+    {
+        "token": "while",
+        "id": 139,
+        "speaker": 0,
+        "start": 42.48,
+        "end": 42.78
+    },
+    {
+        "token": "testing",
+        "id": 140,
+        "speaker": 0,
+        "start": 42.88,
+        "end": 43.16
+    },
+    {
+        "token": "is",
+        "id": 141,
+        "speaker": 0,
+        "start": 43.18,
+        "end": 43.26
+    },
+    {
+        "token": "running",
+        "id": 142,
+        "speaker": 0,
+        "start": 43.3,
+        "end": 43.54
+    },
+    {
+        "token": "through",
+        "id": 143,
+        "speaker": 0,
+        "start": 43.58,
+        "end": 43.76
+    },
+    {
+        "token": "everything.",
+        "id": 144,
+        "speaker": 0,
+        "start": 43.8,
+        "end": 44.24
+    },
+    {
+        "token": "Um",
+        "id": 145,
+        "speaker": 0,
+        "start": 44.94,
+        "end": 45.04
+    },
+    {
+        "token": "But",
+        "id": 146,
+        "speaker": 0,
+        "start": 45.08,
+        "end": 45.16
+    },
+    {
+        "token": "this",
+        "id": 147,
+        "speaker": 0,
+        "start": 45.2,
+        "end": 45.36
+    },
+    {
+        "token": "is",
+        "id": 148,
+        "speaker": 0,
+        "start": 45.46,
+        "end": 45.48
+    },
+    {
+        "token": "like",
+        "id": 149,
+        "speaker": 0,
+        "start": 45.5,
+        "end": 45.58
+    },
+    {
+        "token": "the",
+        "id": 150,
+        "speaker": 0,
+        "start": 45.77,
+        "end": 45.97
+    },
+    {
+        "token": "the",
+        "id": 151,
+        "speaker": 0,
+        "start": 46.01,
+        "end": 46.05
+    },
+    {
+        "token": "timeline",
+        "id": 152,
+        "speaker": 0,
+        "start": 46.11,
+        "end": 46.45
+    },
+    {
+        "token": "that",
+        "id": 153,
+        "speaker": 0,
+        "start": 46.47,
+        "end": 46.55
+    },
+    {
+        "token": "he",
+        "id": 154,
+        "speaker": 0,
+        "start": 46.57,
+        "end": 46.61
+    },
+    {
+        "token": "has",
+        "id": 155,
+        "speaker": 0,
+        "start": 46.65,
+        "end": 46.87
+    },
+    {
+        "token": "for",
+        "id": 156,
+        "speaker": 0,
+        "start": 46.91,
+        "end": 47.01
+    },
+    {
+        "token": "the",
+        "id": 157,
+        "speaker": 0,
+        "start": 47.03,
+        "end": 47.09
+    },
+    {
+        "token": "ones",
+        "id": 158,
+        "speaker": 0,
+        "start": 47.19,
+        "end": 47.33
+    },
+    {
+        "token": "that",
+        "id": 159,
+        "speaker": 0,
+        "start": 47.37,
+        "end": 47.47
+    },
+    {
+        "token": "we're",
+        "id": 160,
+        "speaker": 0,
+        "start": 47.55,
+        "end": 47.65
+    },
+    {
+        "token": "currently",
+        "id": 161,
+        "speaker": 0,
+        "start": 47.67,
+        "end": 48.23
+    },
+    {
+        "token": "working",
+        "id": 162,
+        "speaker": 0,
+        "start": 49.21,
+        "end": 49.51
+    },
+    {
+        "token": "on",
+        "id": 163,
+        "speaker": 0,
+        "start": 49.65,
+        "end": 49.73
+    },
+    {
+        "token": "or",
+        "id": 164,
+        "speaker": 0,
+        "start": 49.83,
+        "end": 49.97
+    },
+    {
+        "token": "you",
+        "id": 165,
+        "speaker": 0,
+        "start": 50.02,
+        "end": 50.11
+    },
+    {
+        "token": "know,",
+        "id": 166,
+        "speaker": 0,
+        "start": 50.16,
+        "end": 50.29
+    },
+    {
+        "token": "getting",
+        "id": 167,
+        "speaker": 0,
+        "start": 50.38,
+        "end": 50.47
+    },
+    {
+        "token": "ready.",
+        "id": 168,
+        "speaker": 0,
+        "start": 50.53,
+        "end": 50.79
+    },
+    {
+        "token": "So",
+        "id": 169,
+        "speaker": 0,
+        "start": 50.85,
+        "end": 51.09
+    },
+    {
+        "token": "um",
+        "id": 170,
+        "speaker": 0,
+        "start": 51.65,
+        "end": 51.98
+    },
+    {
+        "token": "starting",
+        "id": 171,
+        "speaker": 0,
+        "start": 52.05,
+        "end": 52.35
+    },
+    {
+        "token": "Monday",
+        "id": 172,
+        "speaker": 0,
+        "start": 52.4,
+        "end": 52.76
+    },
+    {
+        "token": "is",
+        "id": 173,
+        "speaker": 0,
+        "start": 52.78,
+        "end": 52.82
+    },
+    {
+        "token": "when",
+        "id": 174,
+        "speaker": 0,
+        "start": 52.84,
+        "end": 52.92
+    },
+    {
+        "token": "this",
+        "id": 175,
+        "speaker": 0,
+        "start": 52.94,
+        "end": 53.06
+    },
+    {
+        "token": "next",
+        "id": 176,
+        "speaker": 0,
+        "start": 53.12,
+        "end": 53.3
+    },
+    {
+        "token": "sprint",
+        "id": 177,
+        "speaker": 0,
+        "start": 53.38,
+        "end": 53.66
+    },
+    {
+        "token": "will",
+        "id": 178,
+        "speaker": 0,
+        "start": 53.8,
+        "end": 54.0
+    },
+    {
+        "token": "start.",
+        "id": 179,
+        "speaker": 0,
+        "start": 54.06,
+        "end": 54.4
+    },
+    {
+        "token": "We've",
+        "id": 180,
+        "speaker": 0,
+        "start": 54.62,
+        "end": 54.72
+    },
+    {
+        "token": "got",
+        "id": 181,
+        "speaker": 0,
+        "start": 54.74,
+        "end": 54.84
+    },
+    {
+        "token": "the",
+        "id": 182,
+        "speaker": 0,
+        "start": 54.86,
+        "end": 54.92
+    },
+    {
+        "token": "two",
+        "id": 183,
+        "speaker": 0,
+        "start": 54.98,
+        "end": 55.12
+    },
+    {
+        "token": "weeks,",
+        "id": 184,
+        "speaker": 0,
+        "start": 55.2,
+        "end": 55.48
+    },
+    {
+        "token": "and",
+        "id": 185,
+        "speaker": 0,
+        "start": 55.5,
+        "end": 55.78
+    },
+    {
+        "token": "then",
+        "id": 186,
+        "speaker": 0,
+        "start": 55.84,
+        "end": 56.04
+    },
+    {
+        "token": "it'll",
+        "id": 187,
+        "speaker": 0,
+        "start": 56.48,
+        "end": 56.58
+    },
+    {
+        "token": "end",
+        "id": 188,
+        "speaker": 0,
+        "start": 56.6,
+        "end": 56.66
+    },
+    {
+        "token": "on",
+        "id": 189,
+        "speaker": 0,
+        "start": 56.68,
+        "end": 56.74
+    },
+    {
+        "token": "October",
+        "id": 190,
+        "speaker": 0,
+        "start": 56.78,
+        "end": 57.16
+    },
+    {
+        "token": "3rd.",
+        "id": 191,
+        "speaker": 0,
+        "start": 57.18,
+        "end": 57.52
+    },
+    {
+        "token": "Um",
+        "id": 192,
+        "speaker": 0,
+        "start": 58.09,
+        "end": 58.51
+    },
+    {
+        "token": "So",
+        "id": 193,
+        "speaker": 0,
+        "start": 58.79,
+        "end": 58.82
+    },
+    {
+        "token": "like",
+        "id": 194,
+        "speaker": 0,
+        "start": 58.91,
+        "end": 58.94
+    },
+    {
+        "token": "I",
+        "id": 195,
+        "speaker": 0,
+        "start": 58.95,
+        "end": 58.99
+    },
+    {
+        "token": "said",
+        "id": 196,
+        "speaker": 0,
+        "start": 59.03,
+        "end": 59.11
+    },
+    {
+        "token": "hardening",
+        "id": 197,
+        "speaker": 0,
+        "start": 59.15,
+        "end": 59.47
+    },
+    {
+        "token": "starts,",
+        "id": 198,
+        "speaker": 0,
+        "start": 59.53,
+        "end": 59.89
+    },
+    {
+        "token": "and",
+        "id": 199,
+        "speaker": 0,
+        "start": 59.95,
+        "end": 60.01
+    },
+    {
+        "token": "then",
+        "id": 200,
+        "speaker": 0,
+        "start": 60.03,
+        "end": 60.11
+    },
+    {
+        "token": "that",
+        "id": 201,
+        "speaker": 0,
+        "start": 60.15,
+        "end": 60.31
+    },
+    {
+        "token": "will",
+        "id": 202,
+        "speaker": 0,
+        "start": 60.33,
+        "end": 60.45
+    },
+    {
+        "token": "be",
+        "id": 203,
+        "speaker": 0,
+        "start": 60.47,
+        "end": 60.55
+    },
+    {
+        "token": "done.",
+        "id": 204,
+        "speaker": 0,
+        "start": 60.59,
+        "end": 61.51
+    },
+    {
+        "token": "let's",
+        "id": 205,
+        "speaker": 0,
+        "start": 63.41,
+        "end": 63.45
+    },
+    {
+        "token": "see,",
+        "id": 206,
+        "speaker": 0,
+        "start": 63.47,
+        "end": 63.55
+    },
+    {
+        "token": "okay,",
+        "id": 207,
+        "speaker": 0,
+        "start": 63.83,
+        "end": 63.97
+    },
+    {
+        "token": "October",
+        "id": 208,
+        "speaker": 0,
+        "start": 63.11,
+        "end": 64.29
+    },
+    {
+        "token": "10th",
+        "id": 209,
+        "speaker": 0,
+        "start": 64.31,
+        "end": 64.63
+    },
+    {
+        "token": "and",
+        "id": 210,
+        "speaker": 0,
+        "start": 64.66,
+        "end": 64.69
+    },
+    {
+        "token": "then",
+        "id": 211,
+        "speaker": 0,
+        "start": 64.72,
+        "end": 64.87
+    },
+    {
+        "token": "um",
+        "id": 212,
+        "speaker": 0,
+        "start": 65.04,
+        "end": 65.32
+    },
+    {
+        "token": "release",
+        "id": 213,
+        "speaker": 0,
+        "start": 65.38,
+        "end": 65.7
+    },
+    {
+        "token": "and",
+        "id": 214,
+        "speaker": 0,
+        "start": 65.84,
+        "end": 65.96
+    },
+    {
+        "token": "then",
+        "id": 215,
+        "speaker": 0,
+        "start": 65.91,
+        "end": 66.0
+    },
+    {
+        "token": "we'll",
+        "id": 216,
+        "speaker": 0,
+        "start": 66.04,
+        "end": 66.11
+    },
+    {
+        "token": "start",
+        "id": 217,
+        "speaker": 0,
+        "start": 66.15,
+        "end": 66.27
+    },
+    {
+        "token": "the",
+        "id": 218,
+        "speaker": 0,
+        "start": 66.33,
+        "end": 67.08
+    },
+    {
+        "token": "next",
+        "id": 219,
+        "speaker": 0,
+        "start": 67.12,
+        "end": 67.28
+    },
+    {
+        "token": "the",
+        "id": 220,
+        "speaker": 0,
+        "start": 67.0,
+        "end": 67.08
+    },
+    {
+        "token": "next",
+        "id": 221,
+        "speaker": 0,
+        "start": 67.12,
+        "end": 67.28
+    },
+    {
+        "token": "sprint.",
+        "id": 222,
+        "speaker": 0,
+        "start": 67.38,
+        "end": 67.94
+    },
+    {
+        "token": "Um",
+        "id": 223,
+        "speaker": 0,
+        "start": 68.61,
+        "end": 69.06
+    },
+    {
+        "token": "And",
+        "id": 224,
+        "speaker": 0,
+        "start": 69.6,
+        "end": 69.7
+    },
+    {
+        "token": "so",
+        "id": 225,
+        "speaker": 0,
+        "start": 69.76,
+        "end": 69.96
+    },
+    {
+        "token": "then",
+        "id": 226,
+        "speaker": 0,
+        "start": 70.04,
+        "end": 70.26
+    },
+    {
+        "token": "this",
+        "id": 227,
+        "speaker": 0,
+        "start": 70.3,
+        "end": 70.98
+    },
+    {
+        "token": "is",
+        "id": 228,
+        "speaker": 0,
+        "start": 71.02,
+        "end": 71.36
+    },
+    {
+        "token": "everything",
+        "id": 229,
+        "speaker": 0,
+        "start": 71.4,
+        "end": 72.02
+    },
+    {
+        "token": "that",
+        "id": 230,
+        "speaker": 0,
+        "start": 72.14,
+        "end": 72.31
+    },
+    {
+        "token": "we",
+        "id": 231,
+        "speaker": 0,
+        "start": 72.47,
+        "end": 72.97
+    },
+    {
+        "token": "had",
+        "id": 232,
+        "speaker": 0,
+        "start": 73.21,
+        "end": 73.35
+    },
+    {
+        "token": "deemed",
+        "id": 233,
+        "speaker": 0,
+        "start": 73.37,
+        "end": 73.71
+    },
+    {
+        "token": "would",
+        "id": 234,
+        "speaker": 0,
+        "start": 73.97,
+        "end": 74.15
+    },
+    {
+        "token": "fit",
+        "id": 235,
+        "speaker": 0,
+        "start": 74.27,
+        "end": 74.43
+    },
+    {
+        "token": "into",
+        "id": 236,
+        "speaker": 0,
+        "start": 74.51,
+        "end": 74.73
+    },
+    {
+        "token": "this",
+        "id": 237,
+        "speaker": 0,
+        "start": 74.77,
+        "end": 75.03
+    },
+    {
+        "token": "sprint.",
+        "id": 238,
+        "speaker": 0,
+        "start": 75.45,
+        "end": 75.81
+    },
+    {
+        "token": "And",
+        "id": 239,
+        "speaker": 0,
+        "start": 75.89,
+        "end": 75.95
+    },
+    {
+        "token": "so,",
+        "id": 240,
+        "speaker": 0,
+        "start": 75.97,
+        "end": 76.23
+    },
+    {
+        "token": "um",
+        "id": 241,
+        "speaker": 0,
+        "start": 76.75,
+        "end": 76.98
+    },
+    {
+        "token": "I",
+        "id": 242,
+        "speaker": 0,
+        "start": 77.89,
+        "end": 78.03
+    },
+    {
+        "token": "see",
+        "id": 243,
+        "speaker": 0,
+        "start": 78.21,
+        "end": 78.31
+    },
+    {
+        "token": "you",
+        "id": 244,
+        "speaker": 0,
+        "start": 78.35,
+        "end": 78.39
+    },
+    {
+        "token": "had",
+        "id": 245,
+        "speaker": 0,
+        "start": 78.43,
+        "end": 78.47
+    },
+    {
+        "token": "a",
+        "id": 246,
+        "speaker": 0,
+        "start": 78.51,
+        "end": 78.55
+    },
+    {
+        "token": "question",
+        "id": 247,
+        "speaker": 0,
+        "start": 78.57,
+        "end": 78.81
+    },
+    {
+        "token": "on",
+        "id": 248,
+        "speaker": 0,
+        "start": 78.85,
+        "end": 78.93
+    },
+    {
+        "token": "here,",
+        "id": 249,
+        "speaker": 0,
+        "start": 78.97,
+        "end": 79.11
+    },
+    {
+        "token": "I",
+        "id": 250,
+        "speaker": 0,
+        "start": 79.13,
+        "end": 79.15
+    },
+    {
+        "token": "guess",
+        "id": 251,
+        "speaker": 0,
+        "start": 79.17,
+        "end": 79.27
+    },
+    {
+        "token": "he",
+        "id": 252,
+        "speaker": 0,
+        "start": 79.29,
+        "end": 79.36
+    },
+    {
+        "token": "wanted",
+        "id": 253,
+        "speaker": 0,
+        "start": 79.39,
+        "end": 79.58
+    },
+    {
+        "token": "to",
+        "id": 254,
+        "speaker": 0,
+        "start": 79.59,
+        "end": 79.64
+    },
+    {
+        "token": "check",
+        "id": 255,
+        "speaker": 0,
+        "start": 79.66,
+        "end": 79.83
+    },
+    {
+        "token": "with",
+        "id": 256,
+        "speaker": 0,
+        "start": 79.86,
+        "end": 79.94
+    },
+    {
+        "token": "you",
+        "id": 257,
+        "speaker": 0,
+        "start": 79.95,
+        "end": 80.02
+    },
+    {
+        "token": "guys,",
+        "id": 258,
+        "speaker": 0,
+        "start": 80.06,
+        "end": 80.22
+    },
+    {
+        "token": "like",
+        "id": 259,
+        "speaker": 0,
+        "start": 80.24,
+        "end": 80.36
+    },
+    {
+        "token": "is",
+        "id": 260,
+        "speaker": 0,
+        "start": 80.4,
+        "end": 80.48
+    },
+    {
+        "token": "this",
+        "id": 261,
+        "speaker": 0,
+        "start": 80.52,
+        "end": 80.74
+    },
+    {
+        "token": "list,",
+        "id": 262,
+        "speaker": 0,
+        "start": 80.82,
+        "end": 81.14
+    },
+    {
+        "token": "does",
+        "id": 263,
+        "speaker": 0,
+        "start": 81.3,
+        "end": 81.38
+    },
+    {
+        "token": "this",
+        "id": 264,
+        "speaker": 0,
+        "start": 81.4,
+        "end": 81.58
+    },
+    {
+        "token": "work",
+        "id": 265,
+        "speaker": 0,
+        "start": 81.62,
+        "end": 81.86
+    },
+    {
+        "token": "for",
+        "id": 266,
+        "speaker": 0,
+        "start": 81.88,
+        "end": 81.98
+    },
+    {
+        "token": "you",
+        "id": 267,
+        "speaker": 0,
+        "start": 82.0,
+        "end": 82.14
+    },
+    {
+        "token": "guys,",
+        "id": 268,
+        "speaker": 0,
+        "start": 82.18,
+        "end": 82.46
+    },
+    {
+        "token": "is",
+        "id": 269,
+        "speaker": 0,
+        "start": 82.48,
+        "end": 82.52
+    },
+    {
+        "token": "this",
+        "id": 270,
+        "speaker": 0,
+        "start": 82.54,
+        "end": 82.62
+    },
+    {
+        "token": "like",
+        "id": 271,
+        "speaker": 0,
+        "start": 82.7,
+        "end": 82.88
+    },
+    {
+        "token": "the",
+        "id": 272,
+        "speaker": 0,
+        "start": 82.92,
+        "end": 82.98
+    },
+    {
+        "token": "priority,",
+        "id": 273,
+        "speaker": 0,
+        "start": 83.06,
+        "end": 83.56
+    },
+    {
+        "token": "so",
+        "id": 274,
+        "speaker": 0,
+        "start": 83.98,
+        "end": 84.3
+    },
+    {
+        "token": "what",
+        "id": 275,
+        "speaker": 0,
+        "start": 84.36,
+        "end": 84.5
+    },
+    {
+        "token": "you",
+        "id": 276,
+        "speaker": 0,
+        "start": 84.54,
+        "end": 84.6
+    },
+    {
+        "token": "would",
+        "id": 277,
+        "speaker": 0,
+        "start": 84.64,
+        "end": 84.78
+    },
+    {
+        "token": "like",
+        "id": 278,
+        "speaker": 0,
+        "start": 84.82,
+        "end": 84.94
+    },
+    {
+        "token": "to",
+        "id": 279,
+        "speaker": 0,
+        "start": 85.0,
+        "end": 85.08
+    },
+    {
+        "token": "see",
+        "id": 280,
+        "speaker": 0,
+        "start": 85.12,
+        "end": 85.26
+    },
+    {
+        "token": "go",
+        "id": 281,
+        "speaker": 0,
+        "start": 85.34,
+        "end": 85.54
+    },
+    {
+        "token": "into",
+        "id": 282,
+        "speaker": 0,
+        "start": 85.56,
+        "end": 85.76
+    },
+    {
+        "token": "this,",
+        "id": 283,
+        "speaker": 0,
+        "start": 85.8,
+        "end": 86.04
+    },
+    {
+        "token": "and",
+        "id": 284,
+        "speaker": 0,
+        "start": 86.12,
+        "end": 86.22
+    },
+    {
+        "token": "if",
+        "id": 285,
+        "speaker": 0,
+        "start": 86.24,
+        "end": 86.28
+    },
+    {
+        "token": "not,",
+        "id": 286,
+        "speaker": 0,
+        "start": 86.34,
+        "end": 86.62
+    },
+    {
+        "token": "um",
+        "id": 287,
+        "speaker": 0,
+        "start": 87.01,
+        "end": 87.27
+    },
+    {
+        "token": "we",
+        "id": 288,
+        "speaker": 0,
+        "start": 87.37,
+        "end": 87.43
+    },
+    {
+        "token": "can",
+        "id": 289,
+        "speaker": 0,
+        "start": 87.51,
+        "end": 87.61
+    },
+    {
+        "token": "kind",
+        "id": 290,
+        "speaker": 0,
+        "start": 87.64,
+        "end": 87.77
+    },
+    {
+        "token": "of",
+        "id": 291,
+        "speaker": 0,
+        "start": 87.82,
+        "end": 87.91
+    },
+    {
+        "token": "look",
+        "id": 292,
+        "speaker": 0,
+        "start": 87.95,
+        "end": 88.07
+    },
+    {
+        "token": "at",
+        "id": 293,
+        "speaker": 0,
+        "start": 88.09,
+        "end": 88.19
+    },
+    {
+        "token": "it",
+        "id": 294,
+        "speaker": 0,
+        "start": 88.25,
+        "end": 88.29
+    },
+    {
+        "token": "again,",
+        "id": 295,
+        "speaker": 0,
+        "start": 88.35,
+        "end": 88.61
+    },
+    {
+        "token": "I",
+        "id": 296,
+        "speaker": 0,
+        "start": 88.65,
+        "end": 88.73
+    },
+    {
+        "token": "guess,",
+        "id": 297,
+        "speaker": 0,
+        "start": 88.75,
+        "end": 88.95
+    },
+    {
+        "token": "and",
+        "id": 298,
+        "speaker": 0,
+        "start": 88.97,
+        "end": 89.05
+    },
+    {
+        "token": "see",
+        "id": 299,
+        "speaker": 0,
+        "start": 89.09,
+        "end": 89.39
+    },
+    {
+        "token": "um",
+        "id": 300,
+        "speaker": 0,
+        "start": 90.17,
+        "end": 90.48
+    },
+    {
+        "token": "if",
+        "id": 301,
+        "speaker": 0,
+        "start": 90.51,
+        "end": 90.57
+    },
+    {
+        "token": "we",
+        "id": 302,
+        "speaker": 0,
+        "start": 90.61,
+        "end": 90.71
+    },
+    {
+        "token": "need",
+        "id": 303,
+        "speaker": 0,
+        "start": 90.77,
+        "end": 90.85
+    },
+    {
+        "token": "to",
+        "id": 304,
+        "speaker": 0,
+        "start": 90.87,
+        "end": 90.91
+    },
+    {
+        "token": "make",
+        "id": 305,
+        "speaker": 0,
+        "start": 90.93,
+        "end": 91.09
+    },
+    {
+        "token": "any",
+        "id": 306,
+        "speaker": 0,
+        "start": 91.15,
+        "end": 91.31
+    },
+    {
+        "token": "changes",
+        "id": 307,
+        "speaker": 0,
+        "start": 91.35,
+        "end": 91.87
+    },
+    {
+        "token": "or",
+        "id": 308,
+        "speaker": 0,
+        "start": 92.11,
+        "end": 92.21
+    },
+    {
+        "token": "not.",
+        "id": 309,
+        "speaker": 0,
+        "start": 92.27,
+        "end": 92.81
+    },
+    {
+        "token": "But",
+        "id": 310,
+        "speaker": 0,
+        "start": 92.79,
+        "end": 93.44
+    },
+    {
+        "token": "I",
+        "id": 311,
+        "speaker": 1,
+        "start": 93.56,
+        "end": 93.61
+    },
+    {
+        "token": "think",
+        "id": 312,
+        "speaker": 1,
+        "start": 93.65,
+        "end": 93.88
+    },
+    {
+        "token": "I",
+        "id": 313,
+        "speaker": 1,
+        "start": 94.87,
+        "end": 94.92
+    },
+    {
+        "token": "think",
+        "id": 314,
+        "speaker": 1,
+        "start": 95.01,
+        "end": 95.11
+    },
+    {
+        "token": "Sorry.",
+        "id": 315,
+        "speaker": 0,
+        "start": 95.14,
+        "end": 95.19
+    },
+    {
+        "token": "we",
+        "id": 316,
+        "speaker": 1,
+        "start": 95.15,
+        "end": 95.32
+    },
+    {
+        "token": "got",
+        "id": 317,
+        "speaker": 1,
+        "start": 95.42,
+        "end": 95.57
+    },
+    {
+        "token": "that",
+        "id": 318,
+        "speaker": 1,
+        "start": 95.64,
+        "end": 95.78
+    },
+    {
+        "token": "I",
+        "id": 319,
+        "speaker": 1,
+        "start": 95.86,
+        "end": 95.91
+    },
+    {
+        "token": "think",
+        "id": 320,
+        "speaker": 1,
+        "start": 95.95,
+        "end": 95.98
+    },
+    {
+        "token": "we",
+        "id": 321,
+        "speaker": 1,
+        "start": 96.04,
+        "end": 96.12
+    },
+    {
+        "token": "got",
+        "id": 322,
+        "speaker": 1,
+        "start": 96.16,
+        "end": 96.26
+    },
+    {
+        "token": "that",
+        "id": 323,
+        "speaker": 1,
+        "start": 96.3,
+        "end": 96.52
+    },
+    {
+        "token": "ready",
+        "id": 324,
+        "speaker": 1,
+        "start": 96.62,
+        "end": 96.86
+    },
+    {
+        "token": "if",
+        "id": 325,
+        "speaker": 1,
+        "start": 96.96,
+        "end": 97.02
+    },
+    {
+        "token": "you",
+        "id": 326,
+        "speaker": 1,
+        "start": 97.04,
+        "end": 97.14
+    },
+    {
+        "token": "want",
+        "id": 327,
+        "speaker": 1,
+        "start": 97.18,
+        "end": 97.28
+    },
+    {
+        "token": "to",
+        "id": 328,
+        "speaker": 1,
+        "start": 97.3,
+        "end": 97.34
+    },
+    {
+        "token": "jump",
+        "id": 329,
+        "speaker": 1,
+        "start": 97.38,
+        "end": 97.56
+    },
+    {
+        "token": "into",
+        "id": 330,
+        "speaker": 1,
+        "start": 97.62,
+        "end": 97.78
+    },
+    {
+        "token": "that",
+        "id": 331,
+        "speaker": 1,
+        "start": 97.82,
+        "end": 97.96
+    },
+    {
+        "token": "now",
+        "id": 332,
+        "speaker": 1,
+        "start": 98.04,
+        "end": 98.28
+    },
+    {
+        "token": "or",
+        "id": 333,
+        "speaker": 1,
+        "start": 98.3,
+        "end": 98.34
+    },
+    {
+        "token": "if",
+        "id": 334,
+        "speaker": 1,
+        "start": 98.36,
+        "end": 98.4
+    },
+    {
+        "token": "you",
+        "id": 335,
+        "speaker": 1,
+        "start": 98.44,
+        "end": 98.52
+    },
+    {
+        "token": "want",
+        "id": 336,
+        "speaker": 1,
+        "start": 98.54,
+        "end": 98.62
+    },
+    {
+        "token": "to",
+        "id": 337,
+        "speaker": 1,
+        "start": 98.64,
+        "end": 98.68
+    },
+    {
+        "token": "wait",
+        "id": 338,
+        "speaker": 1,
+        "start": 98.7,
+        "end": 98.88
+    },
+    {
+        "token": "until",
+        "id": 339,
+        "speaker": 1,
+        "start": 99.12,
+        "end": 99.22
+    },
+    {
+        "token": "after",
+        "id": 340,
+        "speaker": 1,
+        "start": 99.24,
+        "end": 99.38
+    },
+    {
+        "token": "the",
+        "id": 341,
+        "speaker": 1,
+        "start": 99.42,
+        "end": 99.52
+    },
+    {
+        "token": "slides.",
+        "id": 342,
+        "speaker": 1,
+        "start": 99.68,
+        "end": 100.18
+    },
+    {
+        "token": "Yeah,",
+        "id": 343,
+        "speaker": 0,
+        "start": 100.34,
+        "end": 100.5
+    },
+    {
+        "token": "no,",
+        "id": 344,
+        "speaker": 0,
+        "start": 100.54,
+        "end": 100.64
+    },
+    {
+        "token": "I",
+        "id": 345,
+        "speaker": 0,
+        "start": 100.66,
+        "end": 100.68
+    },
+    {
+        "token": "think",
+        "id": 346,
+        "speaker": 0,
+        "start": 100.72,
+        "end": 100.84
+    },
+    {
+        "token": "that",
+        "id": 347,
+        "speaker": 0,
+        "start": 101.02,
+        "end": 101.15
+    },
+    {
+        "token": "this",
+        "id": 348,
+        "speaker": 0,
+        "start": 101.24,
+        "end": 101.35
+    },
+    {
+        "token": "is",
+        "id": 349,
+        "speaker": 0,
+        "start": 101.38,
+        "end": 101.42
+    },
+    {
+        "token": "pretty",
+        "id": 350,
+        "speaker": 0,
+        "start": 101.47,
+        "end": 101.68
+    },
+    {
+        "token": "much",
+        "id": 351,
+        "speaker": 0,
+        "start": 101.7,
+        "end": 101.78
+    },
+    {
+        "token": "it.",
+        "id": 352,
+        "speaker": 0,
+        "start": 101.8,
+        "end": 101.9
+    },
+    {
+        "token": "Like,",
+        "id": 353,
+        "speaker": 0,
+        "start": 101.92,
+        "end": 102.1
+    },
+    {
+        "token": "this",
+        "id": 354,
+        "speaker": 0,
+        "start": 102.12,
+        "end": 102.36
+    },
+    {
+        "token": "is",
+        "id": 355,
+        "speaker": 0,
+        "start": 103.03,
+        "end": 103.28
+    },
+    {
+        "token": "Okay.",
+        "id": 356,
+        "speaker": 1,
+        "start": 103.14,
+        "end": 103.21
+    },
+    {
+        "token": "all",
+        "id": 357,
+        "speaker": 0,
+        "start": 103.42,
+        "end": 103.56
+    },
+    {
+        "token": "I",
+        "id": 358,
+        "speaker": 0,
+        "start": 103.58,
+        "end": 103.61
+    },
+    {
+        "token": "had,",
+        "id": 359,
+        "speaker": 0,
+        "start": 103.67,
+        "end": 103.91
+    },
+    {
+        "token": "so.",
+        "id": 360,
+        "speaker": 0,
+        "start": 103.93,
+        "end": 104.17
+    },
+    {
+        "token": "OK,",
+        "id": 361,
+        "speaker": 1,
+        "start": 106.97,
+        "end": 107.37
+    },
+    {
+        "token": "so",
+        "id": 362,
+        "speaker": 1,
+        "start": 107.51,
+        "end": 107.67
+    },
+    {
+        "token": "the",
+        "id": 363,
+        "speaker": 1,
+        "start": 108.71,
+        "end": 108.85
+    },
+    {
+        "token": "number",
+        "id": 364,
+        "speaker": 1,
+        "start": 108.89,
+        "end": 109.09
+    },
+    {
+        "token": "one",
+        "id": 365,
+        "speaker": 1,
+        "start": 109.19,
+        "end": 109.31
+    },
+    {
+        "token": "thing",
+        "id": 366,
+        "speaker": 1,
+        "start": 109.37,
+        "end": 109.59
+    },
+    {
+        "token": "that",
+        "id": 367,
+        "speaker": 1,
+        "start": 109.63,
+        "end": 109.75
+    },
+    {
+        "token": "we",
+        "id": 368,
+        "speaker": 1,
+        "start": 109.79,
+        "end": 109.91
+    },
+    {
+        "token": "had",
+        "id": 369,
+        "speaker": 1,
+        "start": 109.95,
+        "end": 110.13
+    },
+    {
+        "token": "down",
+        "id": 370,
+        "speaker": 1,
+        "start": 110.41,
+        "end": 110.67
+    },
+    {
+        "token": "was",
+        "id": 371,
+        "speaker": 1,
+        "start": 111.11,
+        "end": 111.35
+    },
+    {
+        "token": "just",
+        "id": 372,
+        "speaker": 1,
+        "start": 111.53,
+        "end": 111.61
+    },
+    {
+        "token": "making",
+        "id": 373,
+        "speaker": 1,
+        "start": 112.39,
+        "end": 112.78
+    },
+    {
+        "token": "100%",
+        "id": 374,
+        "speaker": 1,
+        "start": 113.03,
+        "end": 113.3
+    },
+    {
+        "token": "100%",
+        "id": 375,
+        "speaker": 1,
+        "start": 113.84,
+        "end": 114.21
+    },
+    {
+        "token": "sure",
+        "id": 376,
+        "speaker": 1,
+        "start": 114.34,
+        "end": 114.6
+    },
+    {
+        "token": "we're",
+        "id": 377,
+        "speaker": 1,
+        "start": 114.66,
+        "end": 114.8
+    },
+    {
+        "token": "good",
+        "id": 378,
+        "speaker": 1,
+        "start": 114.84,
+        "end": 115.08
+    },
+    {
+        "token": "on",
+        "id": 379,
+        "speaker": 1,
+        "start": 115.14,
+        "end": 115.18
+    },
+    {
+        "token": "that",
+        "id": 380,
+        "speaker": 1,
+        "start": 115.29,
+        "end": 115.33
+    },
+    {
+        "token": "all",
+        "id": 381,
+        "speaker": 1,
+        "start": 115.56,
+        "end": 115.71
+    },
+    {
+        "token": "all",
+        "id": 382,
+        "speaker": 1,
+        "start": 115.79,
+        "end": 115.9
+    },
+    {
+        "token": "the",
+        "id": 383,
+        "speaker": 1,
+        "start": 115.96,
+        "end": 116.08
+    },
+    {
+        "token": "fidelity",
+        "id": 384,
+        "speaker": 1,
+        "start": 116.2,
+        "end": 116.62
+    },
+    {
+        "token": "stuff.",
+        "id": 385,
+        "speaker": 1,
+        "start": 116.91,
+        "end": 117.44
+    },
+    {
+        "token": "OK.",
+        "id": 386,
+        "speaker": 0,
+        "start": 119.22,
+        "end": 119.53
+    },
+    {
+        "token": "We're",
+        "id": 387,
+        "speaker": 1,
+        "start": 119.33,
+        "end": 119.38
+    },
+    {
+        "token": "going",
+        "id": 388,
+        "speaker": 1,
+        "start": 119.42,
+        "end": 119.59
+    },
+    {
+        "token": "for",
+        "id": 389,
+        "speaker": 1,
+        "start": 119.61,
+        "end": 119.65
+    },
+    {
+        "token": "we're",
+        "id": 390,
+        "speaker": 1,
+        "start": 119.67,
+        "end": 119.7
+    },
+    {
+        "token": "going",
+        "id": 391,
+        "speaker": 1,
+        "start": 119.72,
+        "end": 119.9
+    },
+    {
+        "token": "to",
+        "id": 392,
+        "speaker": 1,
+        "start": 119.92,
+        "end": 119.96
+    },
+    {
+        "token": "send",
+        "id": 393,
+        "speaker": 1,
+        "start": 119.98,
+        "end": 120.12
+    },
+    {
+        "token": "the",
+        "id": 394,
+        "speaker": 1,
+        "start": 120.14,
+        "end": 120.32
+    },
+    {
+        "token": "census",
+        "id": 395,
+        "speaker": 1,
+        "start": 120.34,
+        "end": 120.75
+    },
+    {
+        "token": "this",
+        "id": 396,
+        "speaker": 1,
+        "start": 120.77,
+        "end": 120.91
+    },
+    {
+        "token": "week,",
+        "id": 397,
+        "speaker": 1,
+        "start": 121.0,
+        "end": 121.54
+    },
+    {
+        "token": "uh",
+        "id": 398,
+        "speaker": 1,
+        "start": 122.41,
+        "end": 122.91
+    },
+    {
+        "token": "I",
+        "id": 399,
+        "speaker": 1,
+        "start": 121.99,
+        "end": 122.87
+    },
+    {
+        "token": "think",
+        "id": 400,
+        "speaker": 1,
+        "start": 122.93,
+        "end": 123.05
+    },
+    {
+        "token": "we're",
+        "id": 401,
+        "speaker": 1,
+        "start": 123.07,
+        "end": 123.17
+    },
+    {
+        "token": "working",
+        "id": 402,
+        "speaker": 1,
+        "start": 123.19,
+        "end": 123.47
+    },
+    {
+        "token": "on",
+        "id": 403,
+        "speaker": 1,
+        "start": 123.51,
+        "end": 123.59
+    },
+    {
+        "token": "the",
+        "id": 404,
+        "speaker": 1,
+        "start": 123.63,
+        "end": 123.69
+    },
+    {
+        "token": "money",
+        "id": 405,
+        "speaker": 1,
+        "start": 123.75,
+        "end": 123.97
+    },
+    {
+        "token": "file,",
+        "id": 406,
+        "speaker": 1,
+        "start": 124.25,
+        "end": 124.67
+    },
+    {
+        "token": "should",
+        "id": 407,
+        "speaker": 1,
+        "start": 124.83,
+        "end": 124.99
+    },
+    {
+        "token": "have",
+        "id": 408,
+        "speaker": 1,
+        "start": 125.03,
+        "end": 125.15
+    },
+    {
+        "token": "all",
+        "id": 409,
+        "speaker": 1,
+        "start": 125.19,
+        "end": 125.29
+    },
+    {
+        "token": "that",
+        "id": 410,
+        "speaker": 1,
+        "start": 125.35,
+        "end": 125.47
+    },
+    {
+        "token": "ready.",
+        "id": 411,
+        "speaker": 1,
+        "start": 125.57,
+        "end": 125.83
+    },
+    {
+        "token": "We",
+        "id": 412,
+        "speaker": 1,
+        "start": 125.89,
+        "end": 126.02
+    },
+    {
+        "token": "just",
+        "id": 413,
+        "speaker": 1,
+        "start": 126.06,
+        "end": 126.14
+    },
+    {
+        "token": "want",
+        "id": 414,
+        "speaker": 1,
+        "start": 126.19,
+        "end": 126.28
+    },
+    {
+        "token": "to",
+        "id": 415,
+        "speaker": 1,
+        "start": 126.3,
+        "end": 126.34
+    },
+    {
+        "token": "make",
+        "id": 416,
+        "speaker": 1,
+        "start": 126.36,
+        "end": 126.44
+    },
+    {
+        "token": "sure",
+        "id": 417,
+        "speaker": 1,
+        "start": 126.54,
+        "end": 126.64
+    },
+    {
+        "token": "we",
+        "id": 418,
+        "speaker": 1,
+        "start": 126.68,
+        "end": 126.76
+    },
+    {
+        "token": "have",
+        "id": 419,
+        "speaker": 1,
+        "start": 126.78,
+        "end": 126.92
+    },
+    {
+        "token": "everything",
+        "id": 420,
+        "speaker": 1,
+        "start": 127.0,
+        "end": 127.3
+    },
+    {
+        "token": "prepared",
+        "id": 421,
+        "speaker": 1,
+        "start": 127.38,
+        "end": 127.74
+    },
+    {
+        "token": "for",
+        "id": 422,
+        "speaker": 1,
+        "start": 127.78,
+        "end": 127.96
+    },
+    {
+        "token": "them.",
+        "id": 423,
+        "speaker": 1,
+        "start": 127.98,
+        "end": 128.7
+    },
+    {
+        "token": "Yeah,",
+        "id": 424,
+        "speaker": 0,
+        "start": 128.72,
+        "end": 129.28
+    },
+    {
+        "token": "and",
+        "id": 425,
+        "speaker": 0,
+        "start": 129.3,
+        "end": 129.42
+    },
+    {
+        "token": "so",
+        "id": 426,
+        "speaker": 0,
+        "start": 129.44,
+        "end": 129.6
+    },
+    {
+        "token": "we",
+        "id": 427,
+        "speaker": 0,
+        "start": 129.95,
+        "end": 130.02
+    },
+    {
+        "token": "9/26,",
+        "id": 428,
+        "speaker": 1,
+        "start": 130.12,
+        "end": 131.17
+    },
+    {
+        "token": "have",
+        "id": 429,
+        "speaker": 0,
+        "start": 130.22,
+        "end": 130.44
+    },
+    {
+        "token": "right,",
+        "id": 430,
+        "speaker": 1,
+        "start": 131.12,
+        "end": 131.44
+    },
+    {
+        "token": "is",
+        "id": 431,
+        "speaker": 1,
+        "start": 131.51,
+        "end": 131.57
+    },
+    {
+        "token": "the",
+        "id": 432,
+        "speaker": 1,
+        "start": 131.78,
+        "end": 132.03
+    },
+    {
+        "token": "uh",
+        "id": 433,
+        "speaker": 1,
+        "start": 132.09,
+        "end": 132.68
+    },
+    {
+        "token": "is",
+        "id": 434,
+        "speaker": 1,
+        "start": 132.97,
+        "end": 133.09
+    },
+    {
+        "token": "the",
+        "id": 435,
+        "speaker": 1,
+        "start": 133.11,
+        "end": 133.17
+    },
+    {
+        "token": "last",
+        "id": 436,
+        "speaker": 1,
+        "start": 133.25,
+        "end": 133.53
+    },
+    {
+        "token": "transmission.",
+        "id": 437,
+        "speaker": 1,
+        "start": 133.61,
+        "end": 134.33
+    },
+    {
+        "token": "So,",
+        "id": 438,
+        "speaker": 1,
+        "start": 134.51,
+        "end": 134.57
+    },
+    {
+        "token": "Yeah,",
+        "id": 439,
+        "speaker": 1,
+        "start": 134.66,
+        "end": 134.83
+    },
+    {
+        "token": "but",
+        "id": 440,
+        "speaker": 1,
+        "start": 134.87,
+        "end": 134.93
+    },
+    {
+        "token": "we",
+        "id": 441,
+        "speaker": 1,
+        "start": 134.95,
+        "end": 135.05
+    },
+    {
+        "token": "want",
+        "id": 442,
+        "speaker": 1,
+        "start": 135.09,
+        "end": 135.31
+    },
+    {
+        "token": "to",
+        "id": 443,
+        "speaker": 1,
+        "start": 135.33,
+        "end": 135.37
+    },
+    {
+        "token": "send",
+        "id": 444,
+        "speaker": 1,
+        "start": 135.43,
+        "end": 135.51
+    },
+    {
+        "token": "that",
+        "id": 445,
+        "speaker": 1,
+        "start": 135.55,
+        "end": 135.77
+    },
+    {
+        "token": "to",
+        "id": 446,
+        "speaker": 1,
+        "start": 135.83,
+        "end": 135.91
+    },
+    {
+        "token": "the",
+        "id": 447,
+        "speaker": 1,
+        "start": 135.97,
+        "end": 136.09
+    },
+    {
+        "token": "system.",
+        "id": 448,
+        "speaker": 1,
+        "start": 136.46,
+        "end": 136.6
+    },
+    {
+        "token": "It's",
+        "id": 449,
+        "speaker": 1,
+        "start": 136.7,
+        "end": 136.84
+    },
+    {
+        "token": "going",
+        "id": 450,
+        "speaker": 1,
+        "start": 136.86,
+        "end": 136.98
+    },
+    {
+        "token": "to",
+        "id": 451,
+        "speaker": 1,
+        "start": 137.02,
+        "end": 137.06
+    },
+    {
+        "token": "be",
+        "id": 452,
+        "speaker": 1,
+        "start": 137.08,
+        "end": 137.12
+    },
+    {
+        "token": "this",
+        "id": 453,
+        "speaker": 1,
+        "start": 137.14,
+        "end": 137.26
+    },
+    {
+        "token": "week,",
+        "id": 454,
+        "speaker": 1,
+        "start": 137.49,
+        "end": 137.55
+    },
+    {
+        "token": "today",
+        "id": 455,
+        "speaker": 1,
+        "start": 137.59,
+        "end": 137.86
+    },
+    {
+        "token": "or",
+        "id": 456,
+        "speaker": 1,
+        "start": 137.91,
+        "end": 137.99
+    },
+    {
+        "token": "tomorrow.",
+        "id": 457,
+        "speaker": 1,
+        "start": 138.14,
+        "end": 138.45
+    },
+    {
+        "token": "Yeah.",
+        "id": 458,
+        "speaker": 0,
+        "start": 138.37,
+        "end": 138.64
+    },
+    {
+        "token": "Yeah,",
+        "id": 459,
+        "speaker": 0,
+        "start": 139.51,
+        "end": 139.56
+    },
+    {
+        "token": "and",
+        "id": 460,
+        "speaker": 0,
+        "start": 139.64,
+        "end": 139.68
+    },
+    {
+        "token": "we're",
+        "id": 461,
+        "speaker": 0,
+        "start": 139.7,
+        "end": 139.74
+    },
+    {
+        "token": "kind",
+        "id": 462,
+        "speaker": 0,
+        "start": 139.78,
+        "end": 139.96
+    },
+    {
+        "token": "of",
+        "id": 463,
+        "speaker": 0,
+        "start": 140.02,
+        "end": 140.06
+    },
+    {
+        "token": "allotting",
+        "id": 464,
+        "speaker": 0,
+        "start": 140.08,
+        "end": 140.38
+    },
+    {
+        "token": "for",
+        "id": 465,
+        "speaker": 0,
+        "start": 140.44,
+        "end": 140.56
+    },
+    {
+        "token": "time",
+        "id": 466,
+        "speaker": 0,
+        "start": 140.64,
+        "end": 140.88
+    },
+    {
+        "token": "for",
+        "id": 467,
+        "speaker": 0,
+        "start": 140.94,
+        "end": 141.06
+    },
+    {
+        "token": "that",
+        "id": 468,
+        "speaker": 0,
+        "start": 141.12,
+        "end": 141.32
+    },
+    {
+        "token": "during",
+        "id": 469,
+        "speaker": 0,
+        "start": 141.36,
+        "end": 141.8
+    },
+    {
+        "token": "all",
+        "id": 470,
+        "speaker": 0,
+        "start": 141.84,
+        "end": 142.02
+    },
+    {
+        "token": "this.",
+        "id": 471,
+        "speaker": 0,
+        "start": 142.1,
+        "end": 142.36
+    },
+    {
+        "token": "Um",
+        "id": 472,
+        "speaker": 0,
+        "start": 142.78,
+        "end": 143.05
+    },
+    {
+        "token": "So",
+        "id": 473,
+        "speaker": 0,
+        "start": 143.86,
+        "end": 144.04
+    },
+    {
+        "token": "we",
+        "id": 474,
+        "speaker": 0,
+        "start": 144.23,
+        "end": 144.34
+    },
+    {
+        "token": "we",
+        "id": 475,
+        "speaker": 0,
+        "start": 144.45,
+        "end": 144.54
+    },
+    {
+        "token": "made",
+        "id": 476,
+        "speaker": 0,
+        "start": 144.57,
+        "end": 144.65
+    },
+    {
+        "token": "sure",
+        "id": 477,
+        "speaker": 0,
+        "start": 144.69,
+        "end": 144.93
+    },
+    {
+        "token": "we",
+        "id": 478,
+        "speaker": 0,
+        "start": 144.95,
+        "end": 145.07
+    },
+    {
+        "token": "left",
+        "id": 479,
+        "speaker": 0,
+        "start": 145.13,
+        "end": 145.43
+    },
+    {
+        "token": "some",
+        "id": 480,
+        "speaker": 0,
+        "start": 145.57,
+        "end": 145.67
+    },
+    {
+        "token": "hours",
+        "id": 481,
+        "speaker": 0,
+        "start": 145.73,
+        "end": 146.05
+    },
+    {
+        "token": "available",
+        "id": 482,
+        "speaker": 0,
+        "start": 146.13,
+        "end": 146.61
+    },
+    {
+        "token": "for",
+        "id": 483,
+        "speaker": 0,
+        "start": 146.67,
+        "end": 146.95
+    },
+    {
+        "token": "if",
+        "id": 484,
+        "speaker": 0,
+        "start": 147.27,
+        "end": 147.35
+    },
+    {
+        "token": "there's",
+        "id": 485,
+        "speaker": 0,
+        "start": 147.37,
+        "end": 147.59
+    },
+    {
+        "token": "any,",
+        "id": 486,
+        "speaker": 0,
+        "start": 147.73,
+        "end": 148.01
+    },
+    {
+        "token": "um",
+        "id": 487,
+        "speaker": 0,
+        "start": 148.53,
+        "end": 148.94
+    },
+    {
+        "token": "you",
+        "id": 488,
+        "speaker": 0,
+        "start": 149.07,
+        "end": 149.15
+    },
+    {
+        "token": "know,",
+        "id": 489,
+        "speaker": 0,
+        "start": 149.21,
+        "end": 149.27
+    },
+    {
+        "token": "like",
+        "id": 490,
+        "speaker": 0,
+        "start": 149.31,
+        "end": 149.39
+    },
+    {
+        "token": "high",
+        "id": 491,
+        "speaker": 0,
+        "start": 149.45,
+        "end": 149.65
+    },
+    {
+        "token": "priority",
+        "id": 492,
+        "speaker": 0,
+        "start": 149.67,
+        "end": 150.33
+    },
+    {
+        "token": "issues",
+        "id": 493,
+        "speaker": 0,
+        "start": 150.35,
+        "end": 150.53
+    },
+    {
+        "token": "that",
+        "id": 494,
+        "speaker": 0,
+        "start": 150.55,
+        "end": 150.63
+    },
+    {
+        "token": "come",
+        "id": 495,
+        "speaker": 0,
+        "start": 150.65,
+        "end": 150.85
+    },
+    {
+        "token": "up",
+        "id": 496,
+        "speaker": 0,
+        "start": 150.95,
+        "end": 151.07
+    },
+    {
+        "token": "um",
+        "id": 497,
+        "speaker": 0,
+        "start": 151.58,
+        "end": 151.88
+    },
+    {
+        "token": "and",
+        "id": 498,
+        "speaker": 0,
+        "start": 151.94,
+        "end": 151.98
+    },
+    {
+        "token": "stuff",
+        "id": 499,
+        "speaker": 0,
+        "start": 152.0,
+        "end": 152.18
+    },
+    {
+        "token": "like",
+        "id": 500,
+        "speaker": 0,
+        "start": 152.2,
+        "end": 152.3
+    },
+    {
+        "token": "that,",
+        "id": 501,
+        "speaker": 0,
+        "start": 152.32,
+        "end": 152.58
+    },
+    {
+        "token": "sending,",
+        "id": 502,
+        "speaker": 0,
+        "start": 152.6,
+        "end": 152.82
+    },
+    {
+        "token": "you",
+        "id": 503,
+        "speaker": 0,
+        "start": 152.86,
+        "end": 153.02
+    },
+    {
+        "token": "know,",
+        "id": 504,
+        "speaker": 0,
+        "start": 153.04,
+        "end": 153.14
+    },
+    {
+        "token": "generating",
+        "id": 505,
+        "speaker": 0,
+        "start": 153.18,
+        "end": 153.5
+    },
+    {
+        "token": "these",
+        "id": 506,
+        "speaker": 0,
+        "start": 153.52,
+        "end": 153.64
+    },
+    {
+        "token": "census",
+        "id": 507,
+        "speaker": 0,
+        "start": 153.7,
+        "end": 153.94
+    },
+    {
+        "token": "files",
+        "id": 508,
+        "speaker": 0,
+        "start": 154.0,
+        "end": 154.3
+    },
+    {
+        "token": "if",
+        "id": 509,
+        "speaker": 0,
+        "start": 154.38,
+        "end": 154.44
+    },
+    {
+        "token": "there's",
+        "id": 510,
+        "speaker": 0,
+        "start": 154.48,
+        "end": 154.62
+    },
+    {
+        "token": "any",
+        "id": 511,
+        "speaker": 0,
+        "start": 154.68,
+        "end": 154.76
+    },
+    {
+        "token": "changes",
+        "id": 512,
+        "speaker": 0,
+        "start": 154.8,
+        "end": 155.06
+    },
+    {
+        "token": "needed.",
+        "id": 513,
+        "speaker": 0,
+        "start": 155.1,
+        "end": 155.34
+    },
+    {
+        "token": "We",
+        "id": 514,
+        "speaker": 0,
+        "start": 155.62,
+        "end": 155.76
+    },
+    {
+        "token": "have",
+        "id": 515,
+        "speaker": 0,
+        "start": 155.8,
+        "end": 155.96
+    },
+    {
+        "token": "like",
+        "id": 516,
+        "speaker": 0,
+        "start": 156.14,
+        "end": 156.28
+    },
+    {
+        "token": "kind",
+        "id": 517,
+        "speaker": 0,
+        "start": 156.3,
+        "end": 156.46
+    },
+    {
+        "token": "of",
+        "id": 518,
+        "speaker": 0,
+        "start": 156.48,
+        "end": 156.52
+    },
+    {
+        "token": "some",
+        "id": 519,
+        "speaker": 0,
+        "start": 156.58,
+        "end": 156.7
+    },
+    {
+        "token": "time",
+        "id": 520,
+        "speaker": 0,
+        "start": 156.8,
+        "end": 157.04
+    },
+    {
+        "token": "buffer",
+        "id": 521,
+        "speaker": 0,
+        "start": 157.1,
+        "end": 157.42
+    },
+    {
+        "token": "within",
+        "id": 522,
+        "speaker": 0,
+        "start": 157.46,
+        "end": 157.82
+    },
+    {
+        "token": "this",
+        "id": 523,
+        "speaker": 0,
+        "start": 157.84,
+        "end": 158.02
+    },
+    {
+        "token": "to",
+        "id": 524,
+        "speaker": 0,
+        "start": 158.22,
+        "end": 158.4
+    },
+    {
+        "token": "to",
+        "id": 525,
+        "speaker": 0,
+        "start": 158.65,
+        "end": 158.71
+    },
+    {
+        "token": "do",
+        "id": 526,
+        "speaker": 0,
+        "start": 158.75,
+        "end": 158.77
+    },
+    {
+        "token": "all",
+        "id": 527,
+        "speaker": 0,
+        "start": 158.78,
+        "end": 158.88
+    },
+    {
+        "token": "that.",
+        "id": 528,
+        "speaker": 0,
+        "start": 158.94,
+        "end": 159.19
+    },
+    {
+        "token": "So.",
+        "id": 529,
+        "speaker": 0,
+        "start": 159.31,
+        "end": 159.45
+    },
+    {
+        "token": "Okay,",
+        "id": 530,
+        "speaker": 1,
+        "start": 159.49,
+        "end": 159.81
+    },
+    {
+        "token": "so",
+        "id": 531,
+        "speaker": 1,
+        "start": 160.15,
+        "end": 160.23
+    },
+    {
+        "token": "that",
+        "id": 532,
+        "speaker": 1,
+        "start": 160.27,
+        "end": 160.41
+    },
+    {
+        "token": "was",
+        "id": 533,
+        "speaker": 1,
+        "start": 160.47,
+        "end": 160.53
+    },
+    {
+        "token": "number",
+        "id": 534,
+        "speaker": 1,
+        "start": 160.57,
+        "end": 160.81
+    },
+    {
+        "token": "one.",
+        "id": 535,
+        "speaker": 1,
+        "start": 160.91,
+        "end": 161.31
+    },
+    {
+        "token": "Number",
+        "id": 536,
+        "speaker": 1,
+        "start": 162.17,
+        "end": 162.83
+    },
+    {
+        "token": "two,",
+        "id": 537,
+        "speaker": 1,
+        "start": 162.91,
+        "end": 163.39
+    },
+    {
+        "token": "uh",
+        "id": 538,
+        "speaker": 1,
+        "start": 164.51,
+        "end": 165.84
+    },
+    {
+        "token": "it",
+        "id": 539,
+        "speaker": 1,
+        "start": 164.94,
+        "end": 165.22
+    },
+    {
+        "token": "says",
+        "id": 540,
+        "speaker": 1,
+        "start": 165.24,
+        "end": 165.35
+    },
+    {
+        "token": "dev",
+        "id": 541,
+        "speaker": 1,
+        "start": 165.46,
+        "end": 165.76
+    },
+    {
+        "token": "ticket",
+        "id": 542,
+        "speaker": 1,
+        "start": 165.78,
+        "end": 166.08
+    },
+    {
+        "token": "1103.",
+        "id": 543,
+        "speaker": 1,
+        "start": 166.1,
+        "end": 167.2
+    },
+    {
+        "token": "I",
+        "id": 544,
+        "speaker": 1,
+        "start": 168.1,
+        "end": 168.14
+    },
+    {
+        "token": "need",
+        "id": 545,
+        "speaker": 1,
+        "start": 168.2,
+        "end": 168.42
+    },
+    {
+        "token": "that",
+        "id": 546,
+        "speaker": 1,
+        "start": 168.48,
+        "end": 168.72
+    },
+    {
+        "token": "deployed",
+        "id": 547,
+        "speaker": 1,
+        "start": 168.85,
+        "end": 169.55
+    },
+    {
+        "token": "to",
+        "id": 548,
+        "speaker": 1,
+        "start": 170.15,
+        "end": 170.31
+    },
+    {
+        "token": "a",
+        "id": 549,
+        "speaker": 1,
+        "start": 170.38,
+        "end": 170.55
+    },
+    {
+        "token": "9/26.",
+        "id": 550,
+        "speaker": 1,
+        "start": 170.61,
+        "end": 171.56
+    },
+    {
+        "token": "Which",
+        "id": 551,
+        "speaker": 0,
+        "start": 173.32,
+        "end": 173.45
+    },
+    {
+        "token": "one",
+        "id": 552,
+        "speaker": 0,
+        "start": 173.46,
+        "end": 173.71
+    },
+    {
+        "token": "was",
+        "id": 553,
+        "speaker": 0,
+        "start": 173.74,
+        "end": 173.79
+    },
+    {
+        "token": "that?",
+        "id": 554,
+        "speaker": 0,
+        "start": 173.83,
+        "end": 174.06
+    },
+    {
+        "token": "The",
+        "id": 555,
+        "speaker": 2,
+        "start": 174.87,
+        "end": 174.97
+    },
+    {
+        "token": "second",
+        "id": 556,
+        "speaker": 2,
+        "start": 175.0,
+        "end": 175.38
+    },
+    {
+        "token": "from",
+        "id": 557,
+        "speaker": 2,
+        "start": 175.46,
+        "end": 175.48
+    },
+    {
+        "token": "Dev...",
+        "id": 558,
+        "speaker": 1,
+        "start": 175.47,
+        "end": 175.69
+    },
+    {
+        "token": "the",
+        "id": 559,
+        "speaker": 2,
+        "start": 175.51,
+        "end": 175.61
+    },
+    {
+        "token": "bottom.",
+        "id": 560,
+        "speaker": 2,
+        "start": 175.63,
+        "end": 176.09
+    },
+    {
+        "token": "Dev",
+        "id": 561,
+        "speaker": 1,
+        "start": 176.69,
+        "end": 176.75
+    },
+    {
+        "token": "ticket",
+        "id": 562,
+        "speaker": 1,
+        "start": 176.83,
+        "end": 177.21
+    },
+    {
+        "token": "1103",
+        "id": 563,
+        "speaker": 1,
+        "start": 177.28,
+        "end": 178.29
+    },
+    {
+        "token": "and",
+        "id": 564,
+        "speaker": 1,
+        "start": 178.53,
+        "end": 178.59
+    },
+    {
+        "token": "then",
+        "id": 565,
+        "speaker": 1,
+        "start": 178.63,
+        "end": 179.03
+    },
+    {
+        "token": "number",
+        "id": 566,
+        "speaker": 1,
+        "start": 179.36,
+        "end": 179.48
+    },
+    {
+        "token": "7",
+        "id": 567,
+        "speaker": 1,
+        "start": 179.53,
+        "end": 180.16
+    },
+    {
+        "token": "I",
+        "id": 568,
+        "speaker": 1,
+        "start": 180.25,
+        "end": 180.33
+    },
+    {
+        "token": "think,",
+        "id": 569,
+        "speaker": 1,
+        "start": 180.4,
+        "end": 180.66
+    },
+    {
+        "token": "yeah",
+        "id": 570,
+        "speaker": 1,
+        "start": 180.85,
+        "end": 180.97
+    },
+    {
+        "token": "okay.",
+        "id": 571,
+        "speaker": 1,
+        "start": 180.98,
+        "end": 181.16
+    },
+    {
+        "token": "Yeah.",
+        "id": 572,
+        "speaker": 0,
+        "start": 181.21,
+        "end": 181.76
+    },
+    {
+        "token": "Um.",
+        "id": 573,
+        "speaker": 0,
+        "start": 182.02,
+        "end": 182.56
+    },
+    {
+        "token": "Which,",
+        "id": 574,
+        "speaker": 0,
+        "start": 182.98,
+        "end": 183.24
+    },
+    {
+        "token": "yeah,",
+        "id": 575,
+        "speaker": 0,
+        "start": 183.46,
+        "end": 183.72
+    },
+    {
+        "token": "so",
+        "id": 576,
+        "speaker": 0,
+        "start": 183.74,
+        "end": 183.8
+    },
+    {
+        "token": "that",
+        "id": 577,
+        "speaker": 0,
+        "start": 183.82,
+        "end": 183.9
+    },
+    {
+        "token": "actually...",
+        "id": 578,
+        "speaker": 0,
+        "start": 184.12,
+        "end": 184.61
+    },
+    {
+        "token": "Um.",
+        "id": 579,
+        "speaker": 0,
+        "start": 184.64,
+        "end": 184.97
+    },
+    {
+        "token": "That's",
+        "id": 580,
+        "speaker": 3,
+        "start": 186.82,
+        "end": 186.96
+    },
+    {
+        "token": "probably",
+        "id": 581,
+        "speaker": 3,
+        "start": 187.02,
+        "end": 187.28
+    },
+    {
+        "token": "a",
+        "id": 582,
+        "speaker": 3,
+        "start": 187.3,
+        "end": 187.36
+    },
+    {
+        "token": "five-minute",
+        "id": 583,
+        "speaker": 3,
+        "start": 187.42,
+        "end": 188.1
+    },
+    {
+        "token": "deal.",
+        "id": 584,
+        "speaker": 3,
+        "start": 188.13,
+        "end": 188.44
+    },
+    {
+        "token": "That's",
+        "id": 585,
+        "speaker": 3,
+        "start": 188.48,
+        "end": 188.69
+    },
+    {
+        "token": "probably",
+        "id": 586,
+        "speaker": 3,
+        "start": 188.75,
+        "end": 188.88
+    },
+    {
+        "token": "a,",
+        "id": 587,
+        "speaker": 3,
+        "start": 188.91,
+        "end": 189.14
+    },
+    {
+        "token": null,
+        "id": 588,
+        "speaker": 3,
+        "start": 189.29,
+        "end": 189.84
+    },
+    {
+        "token": "Yeah,",
+        "id": 589,
+        "speaker": 0,
+        "start": 189.92,
+        "end": 190.12
+    },
+    {
+        "token": "that",
+        "id": 590,
+        "speaker": 0,
+        "start": 190.27,
+        "end": 190.45
+    },
+    {
+        "token": "one...",
+        "id": 591,
+        "speaker": 0,
+        "start": 190.54,
+        "end": 190.98
+    },
+    {
+        "token": "Yeah,",
+        "id": 592,
+        "speaker": 0,
+        "start": 191.19,
+        "end": 191.26
+    },
+    {
+        "token": "that",
+        "id": 593,
+        "speaker": 0,
+        "start": 191.33,
+        "end": 191.51
+    },
+    {
+        "token": "one",
+        "id": 594,
+        "speaker": 0,
+        "start": 191.54,
+        "end": 191.65
+    },
+    {
+        "token": "um",
+        "id": 595,
+        "speaker": 0,
+        "start": 191.74,
+        "end": 192.28
+    },
+    {
+        "token": "shouldn't",
+        "id": 596,
+        "speaker": 0,
+        "start": 193.81,
+        "end": 194.09
+    },
+    {
+        "token": "be",
+        "id": 597,
+        "speaker": 0,
+        "start": 194.23,
+        "end": 194.37
+    },
+    {
+        "token": "too",
+        "id": 598,
+        "speaker": 0,
+        "start": 194.53,
+        "end": 194.79
+    },
+    {
+        "token": "too",
+        "id": 599,
+        "speaker": 0,
+        "start": 194.81,
+        "end": 194.86
+    },
+    {
+        "token": "big",
+        "id": 600,
+        "speaker": 0,
+        "start": 194.96,
+        "end": 195.03
+    },
+    {
+        "token": "of",
+        "id": 601,
+        "speaker": 0,
+        "start": 195.05,
+        "end": 195.09
+    },
+    {
+        "token": "a",
+        "id": 602,
+        "speaker": 0,
+        "start": 195.15,
+        "end": 195.17
+    },
+    {
+        "token": "problem.",
+        "id": 603,
+        "speaker": 0,
+        "start": 195.19,
+        "end": 195.49
+    },
+    {
+        "token": "And",
+        "id": 604,
+        "speaker": 0,
+        "start": 195.88,
+        "end": 195.93
+    },
+    {
+        "token": "what",
+        "id": 605,
+        "speaker": 0,
+        "start": 195.96,
+        "end": 196.17
+    },
+    {
+        "token": "Okay.",
+        "id": 606,
+        "speaker": 1,
+        "start": 196.19,
+        "end": 196.33
+    },
+    {
+        "token": "what",
+        "id": 607,
+        "speaker": 0,
+        "start": 196.38,
+        "end": 196.47
+    },
+    {
+        "token": "day",
+        "id": 608,
+        "speaker": 0,
+        "start": 196.62,
+        "end": 196.69
+    },
+    {
+        "token": "did",
+        "id": 609,
+        "speaker": 0,
+        "start": 196.74,
+        "end": 196.85
+    },
+    {
+        "token": "you",
+        "id": 610,
+        "speaker": 0,
+        "start": 196.92,
+        "end": 197.01
+    },
+    {
+        "token": "say",
+        "id": 611,
+        "speaker": 0,
+        "start": 197.06,
+        "end": 197.12
+    },
+    {
+        "token": "you",
+        "id": 612,
+        "speaker": 0,
+        "start": 197.15,
+        "end": 197.24
+    },
+    {
+        "token": "needed",
+        "id": 613,
+        "speaker": 0,
+        "start": 197.32,
+        "end": 197.41
+    },
+    {
+        "token": "it",
+        "id": 614,
+        "speaker": 0,
+        "start": 197.45,
+        "end": 197.67
+    },
+    {
+        "token": "by?",
+        "id": 615,
+        "speaker": 0,
+        "start": 197.79,
+        "end": 198.0
+    },
+    {
+        "token": "9/26,",
+        "id": 616,
+        "speaker": 1,
+        "start": 198.27,
+        "end": 199.23
+    },
+    {
+        "token": "because",
+        "id": 617,
+        "speaker": 1,
+        "start": 199.35,
+        "end": 199.69
+    },
+    {
+        "token": "that",
+        "id": 618,
+        "speaker": 1,
+        "start": 199.77,
+        "end": 199.93
+    },
+    {
+        "token": "Monday",
+        "id": 619,
+        "speaker": 1,
+        "start": 200.03,
+        "end": 200.57
+    },
+    {
+        "token": "is",
+        "id": 620,
+        "speaker": 1,
+        "start": 200.59,
+        "end": 200.63
+    },
+    {
+        "token": "like,",
+        "id": 621,
+        "speaker": 1,
+        "start": 200.89,
+        "end": 201.78
+    },
+    {
+        "token": "That",
+        "id": 622,
+        "speaker": 1,
+        "start": 203.03,
+        "end": 203.11
+    },
+    {
+        "token": "Monday",
+        "id": 623,
+        "speaker": 1,
+        "start": 203.26,
+        "end": 203.51
+    },
+    {
+        "token": "would",
+        "id": 624,
+        "speaker": 1,
+        "start": 203.55,
+        "end": 203.71
+    },
+    {
+        "token": "be",
+        "id": 625,
+        "speaker": 1,
+        "start": 203.75,
+        "end": 203.81
+    },
+    {
+        "token": "a",
+        "id": 626,
+        "speaker": 1,
+        "start": 203.89,
+        "end": 203.91
+    },
+    {
+        "token": "payroll",
+        "id": 627,
+        "speaker": 1,
+        "start": 203.99,
+        "end": 204.4
+    },
+    {
+        "token": "cycle",
+        "id": 628,
+        "speaker": 1,
+        "start": 204.53,
+        "end": 204.84
+    },
+    {
+        "token": "that's",
+        "id": 629,
+        "speaker": 1,
+        "start": 204.88,
+        "end": 205.02
+    },
+    {
+        "token": "applicable",
+        "id": 630,
+        "speaker": 1,
+        "start": 205.08,
+        "end": 205.62
+    },
+    {
+        "token": "to",
+        "id": 631,
+        "speaker": 1,
+        "start": 205.66,
+        "end": 205.74
+    },
+    {
+        "token": "this.",
+        "id": 632,
+        "speaker": 1,
+        "start": 205.76,
+        "end": 205.96
+    },
+    {
+        "token": "Now",
+        "id": 633,
+        "speaker": 1,
+        "start": 206.82,
+        "end": 206.88
+    },
+    {
+        "token": "if",
+        "id": 634,
+        "speaker": 1,
+        "start": 206.9,
+        "end": 206.96
+    },
+    {
+        "token": "it's",
+        "id": 635,
+        "speaker": 1,
+        "start": 207.06,
+        "end": 207.16
+    },
+    {
+        "token": "going",
+        "id": 636,
+        "speaker": 1,
+        "start": 207.18,
+        "end": 207.32
+    },
+    {
+        "token": "to",
+        "id": 637,
+        "speaker": 1,
+        "start": 207.34,
+        "end": 207.38
+    },
+    {
+        "token": "try",
+        "id": 638,
+        "speaker": 1,
+        "start": 207.4,
+        "end": 207.46
+    },
+    {
+        "token": "to",
+        "id": 639,
+        "speaker": 1,
+        "start": 207.48,
+        "end": 207.52
+    },
+    {
+        "token": "look",
+        "id": 640,
+        "speaker": 1,
+        "start": 207.56,
+        "end": 207.78
+    },
+    {
+        "token": "back,",
+        "id": 641,
+        "speaker": 1,
+        "start": 207.84,
+        "end": 208.14
+    },
+    {
+        "token": "and",
+        "id": 642,
+        "speaker": 1,
+        "start": 208.3,
+        "end": 208.38
+    },
+    {
+        "token": "I",
+        "id": 643,
+        "speaker": 1,
+        "start": 208.44,
+        "end": 208.5
+    },
+    {
+        "token": "need",
+        "id": 644,
+        "speaker": 1,
+        "start": 208.54,
+        "end": 208.8
+    },
+    {
+        "token": "to",
+        "id": 645,
+        "speaker": 1,
+        "start": 208.84,
+        "end": 208.88
+    },
+    {
+        "token": "look",
+        "id": 646,
+        "speaker": 1,
+        "start": 208.92,
+        "end": 209.18
+    },
+    {
+        "token": "forward.",
+        "id": 647,
+        "speaker": 1,
+        "start": 209.26,
+        "end": 209.71
+    },
+    {
+        "token": "You",
+        "id": 648,
+        "speaker": 0,
+        "start": 210.51,
+        "end": 210.59
+    },
+    {
+        "token": "need",
+        "id": 649,
+        "speaker": 0,
+        "start": 210.65,
+        "end": 210.71
+    },
+    {
+        "token": "it",
+        "id": 650,
+        "speaker": 0,
+        "start": 210.74,
+        "end": 210.76
+    },
+    {
+        "token": "by",
+        "id": 651,
+        "speaker": 0,
+        "start": 210.78,
+        "end": 211.03
+    },
+    {
+        "token": "9/26.",
+        "id": 652,
+        "speaker": 0,
+        "start": 211.14,
+        "end": 212.51
+    },
+    {
+        "token": "Yeah,",
+        "id": 653,
+        "speaker": 1,
+        "start": 219.08,
+        "end": 219.26
+    },
+    {
+        "token": "9/26.",
+        "id": 654,
+        "speaker": 1,
+        "start": 219.31,
+        "end": 220.35
+    },
+    {
+        "token": "OK.",
+        "id": 655,
+        "speaker": 0,
+        "start": 220.76,
+        "end": 221.26
+    },
+    {
+        "token": "Which",
+        "id": 656,
+        "speaker": 0,
+        "start": 222.65,
+        "end": 223.01
+    },
+    {
+        "token": "I",
+        "id": 657,
+        "speaker": 0,
+        "start": 223.07,
+        "end": 223.13
+    },
+    {
+        "token": "guess,",
+        "id": 658,
+        "speaker": 0,
+        "start": 223.15,
+        "end": 223.43
+    },
+    {
+        "token": "so",
+        "id": 659,
+        "speaker": 0,
+        "start": 223.47,
+        "end": 223.51
+    },
+    {
+        "token": "that's",
+        "id": 660,
+        "speaker": 0,
+        "start": 223.59,
+        "end": 223.79
+    },
+    {
+        "token": "before",
+        "id": 661,
+        "speaker": 0,
+        "start": 223.89,
+        "end": 224.29
+    },
+    {
+        "token": "like",
+        "id": 662,
+        "speaker": 0,
+        "start": 224.33,
+        "end": 224.53
+    },
+    {
+        "token": "the",
+        "id": 663,
+        "speaker": 0,
+        "start": 224.59,
+        "end": 224.81
+    },
+    {
+        "token": "planned",
+        "id": 664,
+        "speaker": 0,
+        "start": 225.31,
+        "end": 225.45
+    },
+    {
+        "token": "release",
+        "id": 665,
+        "speaker": 0,
+        "start": 225.49,
+        "end": 225.75
+    },
+    {
+        "token": "of",
+        "id": 666,
+        "speaker": 0,
+        "start": 225.81,
+        "end": 225.85
+    },
+    {
+        "token": "everything,",
+        "id": 667,
+        "speaker": 0,
+        "start": 225.87,
+        "end": 226.39
+    },
+    {
+        "token": "but",
+        "id": 668,
+        "speaker": 0,
+        "start": 226.43,
+        "end": 226.53
+    },
+    {
+        "token": "maybe,",
+        "id": 669,
+        "speaker": 0,
+        "start": 226.59,
+        "end": 227.07
+    },
+    {
+        "token": "I",
+        "id": 670,
+        "speaker": 0,
+        "start": 227.17,
+        "end": 227.19
+    },
+    {
+        "token": "don't",
+        "id": 671,
+        "speaker": 0,
+        "start": 227.21,
+        "end": 227.31
+    },
+    {
+        "token": "know,",
+        "id": 672,
+        "speaker": 0,
+        "start": 227.39,
+        "end": 227.49
+    },
+    {
+        "token": "we",
+        "id": 673,
+        "speaker": 0,
+        "start": 227.53,
+        "end": 227.67
+    },
+    {
+        "token": "can",
+        "id": 674,
+        "speaker": 0,
+        "start": 227.69,
+        "end": 227.75
+    },
+    {
+        "token": "take",
+        "id": 675,
+        "speaker": 0,
+        "start": 227.77,
+        "end": 227.87
+    },
+    {
+        "token": "a",
+        "id": 676,
+        "speaker": 0,
+        "start": 227.91,
+        "end": 227.94
+    },
+    {
+        "token": "look,",
+        "id": 677,
+        "speaker": 0,
+        "start": 227.96,
+        "end": 228.07
+    },
+    {
+        "token": "maybe",
+        "id": 678,
+        "speaker": 0,
+        "start": 228.12,
+        "end": 228.38
+    },
+    {
+        "token": "see",
+        "id": 679,
+        "speaker": 0,
+        "start": 228.4,
+        "end": 228.46
+    },
+    {
+        "token": "if",
+        "id": 680,
+        "speaker": 0,
+        "start": 228.47,
+        "end": 228.51
+    },
+    {
+        "token": "we",
+        "id": 681,
+        "speaker": 0,
+        "start": 228.53,
+        "end": 228.64
+    },
+    {
+        "token": "can",
+        "id": 682,
+        "speaker": 0,
+        "start": 228.66,
+        "end": 228.78
+    },
+    {
+        "token": "just",
+        "id": 683,
+        "speaker": 0,
+        "start": 228.8,
+        "end": 228.94
+    },
+    {
+        "token": "like",
+        "id": 684,
+        "speaker": 0,
+        "start": 228.98,
+        "end": 229.24
+    },
+    {
+        "token": "throw",
+        "id": 685,
+        "speaker": 0,
+        "start": 229.8,
+        "end": 230.04
+    },
+    {
+        "token": "that",
+        "id": 686,
+        "speaker": 0,
+        "start": 230.1,
+        "end": 230.24
+    },
+    {
+        "token": "in",
+        "id": 687,
+        "speaker": 0,
+        "start": 230.38,
+        "end": 230.46
+    },
+    {
+        "token": "with",
+        "id": 688,
+        "speaker": 0,
+        "start": 230.5,
+        "end": 230.64
+    },
+    {
+        "token": "the",
+        "id": 689,
+        "speaker": 0,
+        "start": 230.66,
+        "end": 230.72
+    },
+    {
+        "token": "payroll",
+        "id": 690,
+        "speaker": 0,
+        "start": 230.78,
+        "end": 231.12
+    },
+    {
+        "token": "release",
+        "id": 691,
+        "speaker": 0,
+        "start": 231.16,
+        "end": 231.5
+    },
+    {
+        "token": "that's...",
+        "id": 692,
+        "speaker": 0,
+        "start": 231.6,
+        "end": 232.15
+    },
+    {
+        "token": "Um.",
+        "id": 693,
+        "speaker": 0,
+        "start": 232.25,
+        "end": 232.57
+    },
+    {
+        "token": "Yeah.",
+        "id": 694,
+        "speaker": 2,
+        "start": 233.15,
+        "end": 233.52
+    },
+    {
+        "token": null,
+        "id": 695,
+        "speaker": 1,
+        "start": 233.47,
+        "end": 235.11
+    },
+    {
+        "token": "So",
+        "id": 696,
+        "speaker": 2,
+        "start": 233.48,
+        "end": 233.52
+    },
+    {
+        "token": "that's",
+        "id": 697,
+        "speaker": 2,
+        "start": 233.71,
+        "end": 233.8
+    },
+    {
+        "token": "the",
+        "id": 698,
+        "speaker": 2,
+        "start": 233.86,
+        "end": 233.92
+    },
+    {
+        "token": "only",
+        "id": 699,
+        "speaker": 2,
+        "start": 233.94,
+        "end": 234.15
+    },
+    {
+        "token": "payroll",
+        "id": 700,
+        "speaker": 2,
+        "start": 234.25,
+        "end": 234.83
+    },
+    {
+        "token": "issue",
+        "id": 701,
+        "speaker": 2,
+        "start": 235.15,
+        "end": 235.55
+    },
+    {
+        "token": "out",
+        "id": 702,
+        "speaker": 2,
+        "start": 235.57,
+        "end": 235.69
+    },
+    {
+        "token": "there,",
+        "id": 703,
+        "speaker": 2,
+        "start": 235.73,
+        "end": 235.87
+    },
+    {
+        "token": "right?",
+        "id": 704,
+        "speaker": 2,
+        "start": 235.89,
+        "end": 236.36
+    },
+    {
+        "token": "Yeah.",
+        "id": 705,
+        "speaker": 0,
+        "start": 236.93,
+        "end": 237.41
+    },
+    {
+        "token": "Yeah.",
+        "id": 706,
+        "speaker": 4,
+        "start": 237.63,
+        "end": 238.09
+    },
+    {
+        "token": "When",
+        "id": 707,
+        "speaker": 0,
+        "start": 238.16,
+        "end": 238.43
+    },
+    {
+        "token": "When",
+        "id": 708,
+        "speaker": 0,
+        "start": 238.52,
+        "end": 238.57
+    },
+    {
+        "token": "do",
+        "id": 709,
+        "speaker": 0,
+        "start": 238.61,
+        "end": 238.71
+    },
+    {
+        "token": "we",
+        "id": 710,
+        "speaker": 0,
+        "start": 238.88,
+        "end": 238.91
+    },
+    {
+        "token": "have",
+        "id": 711,
+        "speaker": 0,
+        "start": 239.01,
+        "end": 239.07
+    },
+    {
+        "token": "to",
+        "id": 712,
+        "speaker": 0,
+        "start": 239.11,
+        "end": 239.23
+    },
+    {
+        "token": "switch",
+        "id": 713,
+        "speaker": 0,
+        "start": 239.25,
+        "end": 239.53
+    },
+    {
+        "token": "over",
+        "id": 714,
+        "speaker": 0,
+        "start": 239.59,
+        "end": 239.81
+    },
+    {
+        "token": "payroll",
+        "id": 715,
+        "speaker": 0,
+        "start": 239.87,
+        "end": 240.4
+    },
+    {
+        "token": "to",
+        "id": 716,
+        "speaker": 0,
+        "start": 240.46,
+        "end": 240.57
+    },
+    {
+        "token": "the",
+        "id": 717,
+        "speaker": 0,
+        "start": 240.63,
+        "end": 240.72
+    },
+    {
+        "token": "401k",
+        "id": 718,
+        "speaker": 0,
+        "start": 240.74,
+        "end": 241.64
+    },
+    {
+        "token": "staff",
+        "id": 719,
+        "speaker": 0,
+        "start": 241.72,
+        "end": 241.96
+    },
+    {
+        "token": "for",
+        "id": 720,
+        "speaker": 0,
+        "start": 242.0,
+        "end": 242.14
+    },
+    {
+        "token": "fidelity?",
+        "id": 721,
+        "speaker": 0,
+        "start": 242.18,
+        "end": 242.72
+    },
+    {
+        "token": "Like",
+        "id": 722,
+        "speaker": 0,
+        "start": 242.82,
+        "end": 242.92
+    },
+    {
+        "token": "when's",
+        "id": 723,
+        "speaker": 0,
+        "start": 242.96,
+        "end": 243.14
+    },
+    {
+        "token": "the",
+        "id": 724,
+        "speaker": 0,
+        "start": 243.16,
+        "end": 243.24
+    },
+    {
+        "token": "first",
+        "id": 725,
+        "speaker": 0,
+        "start": 243.28,
+        "end": 243.48
+    },
+    {
+        "token": "day",
+        "id": 726,
+        "speaker": 0,
+        "start": 243.54,
+        "end": 243.64
+    },
+    {
+        "token": "you're",
+        "id": 727,
+        "speaker": 0,
+        "start": 243.66,
+        "end": 243.78
+    },
+    {
+        "token": "going",
+        "id": 728,
+        "speaker": 0,
+        "start": 243.8,
+        "end": 243.9
+    },
+    {
+        "token": "to",
+        "id": 729,
+        "speaker": 0,
+        "start": 244.0,
+        "end": 244.04
+    },
+    {
+        "token": "generate",
+        "id": 730,
+        "speaker": 0,
+        "start": 244.06,
+        "end": 244.22
+    },
+    {
+        "token": "a",
+        "id": 731,
+        "speaker": 0,
+        "start": 244.28,
+        "end": 244.3
+    },
+    {
+        "token": "money",
+        "id": 732,
+        "speaker": 0,
+        "start": 244.38,
+        "end": 244.6
+    },
+    {
+        "token": "file",
+        "id": 733,
+        "speaker": 0,
+        "start": 244.66,
+        "end": 244.92
+    },
+    {
+        "token": "for",
+        "id": 734,
+        "speaker": 0,
+        "start": 244.96,
+        "end": 245.08
+    },
+    {
+        "token": "that?",
+        "id": 735,
+        "speaker": 0,
+        "start": 245.12,
+        "end": 245.32
+    },
+    {
+        "token": "The",
+        "id": 736,
+        "speaker": 1,
+        "start": 246.12,
+        "end": 246.46
+    },
+    {
+        "token": "first",
+        "id": 737,
+        "speaker": 1,
+        "start": 246.54,
+        "end": 246.88
+    },
+    {
+        "token": "money",
+        "id": 738,
+        "speaker": 1,
+        "start": 246.97,
+        "end": 247.27
+    },
+    {
+        "token": "file",
+        "id": 739,
+        "speaker": 1,
+        "start": 247.55,
+        "end": 247.75
+    },
+    {
+        "token": "is",
+        "id": 740,
+        "speaker": 1,
+        "start": 247.81,
+        "end": 248.33
+    },
+    {
+        "token": "October",
+        "id": 741,
+        "speaker": 1,
+        "start": 248.73,
+        "end": 249.27
+    },
+    {
+        "token": "2nd.",
+        "id": 742,
+        "speaker": 1,
+        "start": 249.29,
+        "end": 249.97
+    },
+    {
+        "token": "Okay.",
+        "id": 743,
+        "speaker": 0,
+        "start": 251.04,
+        "end": 251.45
+    },
+    {
+        "token": null,
+        "id": 744,
+        "speaker": 0,
+        "start": 251.81,
+        "end": 252.17
+    },
+    {
+        "token": "Trying",
+        "id": 745,
+        "speaker": 0,
+        "start": 252.81,
+        "end": 252.97
+    },
+    {
+        "token": "to",
+        "id": 746,
+        "speaker": 0,
+        "start": 252.99,
+        "end": 253.03
+    },
+    {
+        "token": "think",
+        "id": 747,
+        "speaker": 0,
+        "start": 253.05,
+        "end": 253.17
+    },
+    {
+        "token": "of",
+        "id": 748,
+        "speaker": 0,
+        "start": 253.31,
+        "end": 253.35
+    },
+    {
+        "token": "a",
+        "id": 749,
+        "speaker": 0,
+        "start": 253.37,
+        "end": 253.39
+    },
+    {
+        "token": "way",
+        "id": 750,
+        "speaker": 0,
+        "start": 253.41,
+        "end": 253.59
+    },
+    {
+        "token": "that",
+        "id": 751,
+        "speaker": 0,
+        "start": 253.63,
+        "end": 253.73
+    },
+    {
+        "token": "we",
+        "id": 752,
+        "speaker": 0,
+        "start": 253.79,
+        "end": 253.85
+    },
+    {
+        "token": "could",
+        "id": 753,
+        "speaker": 0,
+        "start": 254.11,
+        "end": 254.35
+    },
+    {
+        "token": "So",
+        "id": 754,
+        "speaker": 0,
+        "start": 254.23,
+        "end": 254.45
+    },
+    {
+        "token": "put",
+        "id": 755,
+        "speaker": 0,
+        "start": 254.61,
+        "end": 254.71
+    },
+    {
+        "token": "lump",
+        "id": 756,
+        "speaker": 0,
+        "start": 255.38,
+        "end": 255.56
+    },
+    {
+        "token": "those",
+        "id": 757,
+        "speaker": 0,
+        "start": 255.64,
+        "end": 255.82
+    },
+    {
+        "token": "together.",
+        "id": 758,
+        "speaker": 0,
+        "start": 255.93,
+        "end": 256.25
+    },
+    {
+        "token": "But",
+        "id": 759,
+        "speaker": 0,
+        "start": 256.34,
+        "end": 256.41
+    },
+    {
+        "token": "I",
+        "id": 760,
+        "speaker": 0,
+        "start": 256.43,
+        "end": 256.55
+    },
+    {
+        "token": "But",
+        "id": 761,
+        "speaker": 1,
+        "start": 256.56,
+        "end": 256.74
+    },
+    {
+        "token": "guess...",
+        "id": 762,
+        "speaker": 0,
+        "start": 256.57,
+        "end": 257.3
+    },
+    {
+        "token": "we",
+        "id": 763,
+        "speaker": 1,
+        "start": 256.83,
+        "end": 256.91
+    },
+    {
+        "token": "need,",
+        "id": 764,
+        "speaker": 1,
+        "start": 256.98,
+        "end": 257.3
+    },
+    {
+        "token": "um",
+        "id": 765,
+        "speaker": 1,
+        "start": 257.43,
+        "end": 258.07
+    },
+    {
+        "token": "so",
+        "id": 766,
+        "speaker": 1,
+        "start": 259.56,
+        "end": 259.6
+    },
+    {
+        "token": "that",
+        "id": 767,
+        "speaker": 1,
+        "start": 259.62,
+        "end": 259.8
+    },
+    {
+        "token": "means",
+        "id": 768,
+        "speaker": 1,
+        "start": 259.82,
+        "end": 259.94
+    },
+    {
+        "token": "the",
+        "id": 769,
+        "speaker": 1,
+        "start": 260.06,
+        "end": 260.22
+    },
+    {
+        "token": "29th,",
+        "id": 770,
+        "speaker": 1,
+        "start": 260.28,
+        "end": 261.08
+    },
+    {
+        "token": "whenever",
+        "id": 771,
+        "speaker": 1,
+        "start": 261.3,
+        "end": 261.82
+    },
+    {
+        "token": "I",
+        "id": 772,
+        "speaker": 1,
+        "start": 261.84,
+        "end": 261.86
+    },
+    {
+        "token": "run",
+        "id": 773,
+        "speaker": 1,
+        "start": 261.88,
+        "end": 261.94
+    },
+    {
+        "token": "payroll,",
+        "id": 774,
+        "speaker": 1,
+        "start": 262.1,
+        "end": 262.56
+    },
+    {
+        "token": "I",
+        "id": 775,
+        "speaker": 1,
+        "start": 262.72,
+        "end": 262.9
+    },
+    {
+        "token": "need",
+        "id": 776,
+        "speaker": 1,
+        "start": 262.92,
+        "end": 263.0
+    },
+    {
+        "token": "that",
+        "id": 777,
+        "speaker": 1,
+        "start": 263.04,
+        "end": 263.24
+    },
+    {
+        "token": "Fidelity",
+        "id": 778,
+        "speaker": 1,
+        "start": 263.42,
+        "end": 264.08
+    },
+    {
+        "token": "file",
+        "id": 779,
+        "speaker": 1,
+        "start": 264.2,
+        "end": 264.56
+    },
+    {
+        "token": "on",
+        "id": 780,
+        "speaker": 1,
+        "start": 264.73,
+        "end": 264.9
+    },
+    {
+        "token": "there.",
+        "id": 781,
+        "speaker": 1,
+        "start": 264.93,
+        "end": 266.23
+    },
+    {
+        "token": "You",
+        "id": 782,
+        "speaker": 1,
+        "start": 266.25,
+        "end": 266.51
+    },
+    {
+        "token": "know,",
+        "id": 783,
+        "speaker": 1,
+        "start": 266.53,
+        "end": 266.63
+    },
+    {
+        "token": "whenever",
+        "id": 784,
+        "speaker": 1,
+        "start": 266.65,
+        "end": 266.81
+    },
+    {
+        "token": "I",
+        "id": 785,
+        "speaker": 1,
+        "start": 266.83,
+        "end": 266.85
+    },
+    {
+        "token": "create",
+        "id": 786,
+        "speaker": 1,
+        "start": 266.87,
+        "end": 267.19
+    },
+    {
+        "token": "that",
+        "id": 787,
+        "speaker": 1,
+        "start": 267.27,
+        "end": 267.43
+    },
+    {
+        "token": "money",
+        "id": 788,
+        "speaker": 1,
+        "start": 267.57,
+        "end": 267.81
+    },
+    {
+        "token": "file,",
+        "id": 789,
+        "speaker": 1,
+        "start": 267.87,
+        "end": 268.25
+    },
+    {
+        "token": "it's",
+        "id": 790,
+        "speaker": 1,
+        "start": 268.27,
+        "end": 268.35
+    },
+    {
+        "token": "got",
+        "id": 791,
+        "speaker": 1,
+        "start": 268.39,
+        "end": 268.55
+    },
+    {
+        "token": "to",
+        "id": 792,
+        "speaker": 1,
+        "start": 268.59,
+        "end": 268.63
+    },
+    {
+        "token": "read",
+        "id": 793,
+        "speaker": 1,
+        "start": 268.67,
+        "end": 268.87
+    },
+    {
+        "token": "Fidelity.",
+        "id": 794,
+        "speaker": 1,
+        "start": 269.03,
+        "end": 269.47
+    },
+    {
+        "token": "So,",
+        "id": 795,
+        "speaker": 1,
+        "start": 270.59,
+        "end": 270.77
+    },
+    {
+        "token": "what",
+        "id": 796,
+        "speaker": 1,
+        "start": 270.85,
+        "end": 271.07
+    },
+    {
+        "token": "is",
+        "id": 797,
+        "speaker": 1,
+        "start": 271.09,
+        "end": 271.23
+    },
+    {
+        "token": "it,",
+        "id": 798,
+        "speaker": 1,
+        "start": 271.31,
+        "end": 271.41
+    },
+    {
+        "token": "September",
+        "id": 799,
+        "speaker": 1,
+        "start": 271.43,
+        "end": 272.18
+    },
+    {
+        "token": "29th?",
+        "id": 800,
+        "speaker": 1,
+        "start": 272.19,
+        "end": 272.51
+    },
+    {
+        "token": "Okay,",
+        "id": 801,
+        "speaker": 0,
+        "start": 274.61,
+        "end": 274.84
+    },
+    {
+        "token": "so",
+        "id": 802,
+        "speaker": 0,
+        "start": 274.86,
+        "end": 274.92
+    },
+    {
+        "token": "what",
+        "id": 803,
+        "speaker": 0,
+        "start": 275.06,
+        "end": 275.21
+    },
+    {
+        "token": "what",
+        "id": 804,
+        "speaker": 0,
+        "start": 275.33,
+        "end": 275.39
+    },
+    {
+        "token": "day",
+        "id": 805,
+        "speaker": 0,
+        "start": 275.45,
+        "end": 275.51
+    },
+    {
+        "token": "would",
+        "id": 806,
+        "speaker": 0,
+        "start": 275.56,
+        "end": 275.67
+    },
+    {
+        "token": "you",
+        "id": 807,
+        "speaker": 0,
+        "start": 275.7,
+        "end": 275.81
+    },
+    {
+        "token": "be",
+        "id": 808,
+        "speaker": 0,
+        "start": 275.88,
+        "end": 275.93
+    },
+    {
+        "token": "running",
+        "id": 809,
+        "speaker": 0,
+        "start": 275.97,
+        "end": 276.14
+    },
+    {
+        "token": "payroll?",
+        "id": 810,
+        "speaker": 0,
+        "start": 276.28,
+        "end": 276.56
+    },
+    {
+        "token": "Like",
+        "id": 811,
+        "speaker": 0,
+        "start": 276.65,
+        "end": 276.71
+    },
+    {
+        "token": "September",
+        "id": 812,
+        "speaker": 0,
+        "start": 276.79,
+        "end": 277.34
+    },
+    {
+        "token": "29th?",
+        "id": 813,
+        "speaker": 0,
+        "start": 277.36,
+        "end": 277.58
+    },
+    {
+        "token": "29th.",
+        "id": 814,
+        "speaker": 1,
+        "start": 278.23,
+        "end": 278.69
+    },
+    {
+        "token": "And",
+        "id": 815,
+        "speaker": 1,
+        "start": 278.84,
+        "end": 278.91
+    },
+    {
+        "token": "and",
+        "id": 816,
+        "speaker": 1,
+        "start": 278.96,
+        "end": 279.07
+    },
+    {
+        "token": "then",
+        "id": 817,
+        "speaker": 1,
+        "start": 279.12,
+        "end": 279.18
+    },
+    {
+        "token": "we're",
+        "id": 818,
+        "speaker": 1,
+        "start": 279.2,
+        "end": 279.32
+    },
+    {
+        "token": "uploading",
+        "id": 819,
+        "speaker": 1,
+        "start": 279.42,
+        "end": 279.96
+    },
+    {
+        "token": "the",
+        "id": 820,
+        "speaker": 1,
+        "start": 280.06,
+        "end": 280.2
+    },
+    {
+        "token": "contributions",
+        "id": 821,
+        "speaker": 1,
+        "start": 280.52,
+        "end": 281.82
+    },
+    {
+        "token": "on",
+        "id": 822,
+        "speaker": 1,
+        "start": 281.9,
+        "end": 281.98
+    },
+    {
+        "token": "the",
+        "id": 823,
+        "speaker": 1,
+        "start": 282.04,
+        "end": 282.1
+    },
+    {
+        "token": "2nd",
+        "id": 824,
+        "speaker": 1,
+        "start": 282.12,
+        "end": 282.66
+    },
+    {
+        "token": "with",
+        "id": 825,
+        "speaker": 1,
+        "start": 282.76,
+        "end": 282.96
+    },
+    {
+        "token": "that",
+        "id": 826,
+        "speaker": 1,
+        "start": 283.12,
+        "end": 283.27
+    },
+    {
+        "token": null,
+        "id": 827,
+        "speaker": 1,
+        "start": 283.31,
+        "end": 284.34
+    },
+    {
+        "token": "Okay,",
+        "id": 828,
+        "speaker": 0,
+        "start": 285.51,
+        "end": 286.41
+    },
+    {
+        "token": "so",
+        "id": 829,
+        "speaker": 0,
+        "start": 286.54,
+        "end": 286.71
+    },
+    {
+        "token": "the",
+        "id": 830,
+        "speaker": 0,
+        "start": 286.73,
+        "end": 286.81
+    },
+    {
+        "token": "29th.",
+        "id": 831,
+        "speaker": 0,
+        "start": 286.84,
+        "end": 287.57
+    },
+    {
+        "token": "I'll",
+        "id": 832,
+        "speaker": 2,
+        "start": 288.44,
+        "end": 288.53
+    },
+    {
+        "token": "be",
+        "id": 833,
+        "speaker": 2,
+        "start": 288.59,
+        "end": 288.66
+    },
+    {
+        "token": "back.",
+        "id": 834,
+        "speaker": 2,
+        "start": 288.85,
+        "end": 289.21
+    },
+    {
+        "token": "So",
+        "id": 835,
+        "speaker": 1,
+        "start": 289.53,
+        "end": 289.75
+    },
+    {
+        "token": "the",
+        "id": 836,
+        "speaker": 1,
+        "start": 289.79,
+        "end": 289.81
+    },
+    {
+        "token": "29th,",
+        "id": 837,
+        "speaker": 1,
+        "start": 289.88,
+        "end": 290.51
+    },
+    {
+        "token": "whenever",
+        "id": 838,
+        "speaker": 1,
+        "start": 291.14,
+        "end": 291.41
+    },
+    {
+        "token": "I",
+        "id": 839,
+        "speaker": 1,
+        "start": 291.43,
+        "end": 291.45
+    },
+    {
+        "token": "run",
+        "id": 840,
+        "speaker": 1,
+        "start": 291.47,
+        "end": 291.55
+    },
+    {
+        "token": "payroll,",
+        "id": 841,
+        "speaker": 1,
+        "start": 291.61,
+        "end": 292.09
+    },
+    {
+        "token": "I",
+        "id": 842,
+        "speaker": 1,
+        "start": 292.17,
+        "end": 292.27
+    },
+    {
+        "token": "need",
+        "id": 843,
+        "speaker": 1,
+        "start": 292.29,
+        "end": 292.39
+    },
+    {
+        "token": "that",
+        "id": 844,
+        "speaker": 1,
+        "start": 292.41,
+        "end": 292.61
+    },
+    {
+        "token": "to",
+        "id": 845,
+        "speaker": 1,
+        "start": 292.63,
+        "end": 292.75
+    },
+    {
+        "token": "refill.",
+        "id": 846,
+        "speaker": 1,
+        "start": 292.84,
+        "end": 293.61
+    }
+]
