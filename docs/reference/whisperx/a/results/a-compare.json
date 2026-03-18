@@ -1,0 +1,133 @@
+{
+    "audio": "a",
+    "compare": [
+        {
+            "process": "normal-normal",
+            "accuracy": 0.75,
+            "direct": [
+                {
+                    "process": "normal-parameters",
+                    "accuracy": 0.7872
+                },
+                {
+                    "process": "normalized-normal",
+                    "accuracy": 0.7348
+                },
+                {
+                    "process": "normalized-parameters",
+                    "accuracy": 0.7854
+                }
+            ],
+            "drop": [
+                {
+                    "process": "normal-parameters",
+                    "accuracy": 0.1385
+                },
+                {
+                    "process": "normalized-normal",
+                    "accuracy": 0.152
+                },
+                {
+                    "process": "normalized-parameters",
+                    "accuracy": 0.152
+                }
+            ]
+        },
+        {
+            "process": "normal-parameters",
+            "accuracy": 0.6824,
+            "direct": [
+                {
+                    "process": "normal-normal",
+                    "accuracy": 0.7753
+                },
+                {
+                    "process": "normalized-normal",
+                    "accuracy": 0.7618
+                },
+                {
+                    "process": "normalized-parameters",
+                    "accuracy": 0.7466
+                }
+            ],
+            "drop": [
+                {
+                    "process": "normal-normal",
+                    "accuracy": 0.1284
+                },
+                {
+                    "process": "normalized-normal",
+                    "accuracy": 0.1554
+                },
+                {
+                    "process": "normalized-parameters",
+                    "accuracy": 0.1554
+                }
+            ]
+        },
+        {
+            "process": "normalized-normal",
+            "accuracy": 0.7568,
+            "direct": [
+                {
+                    "process": "normal-normal",
+                    "accuracy": 0.7585
+                },
+                {
+                    "process": "normal-parameters",
+                    "accuracy": 0.7973
+                },
+                {
+                    "process": "normalized-parameters",
+                    "accuracy": 0.799
+                }
+            ],
+            "drop": [
+                {
+                    "process": "normal-normal",
+                    "accuracy": 0.1081
+                },
+                {
+                    "process": "normal-parameters",
+                    "accuracy": 0.1149
+                },
+                {
+                    "process": "normalized-parameters",
+                    "accuracy": 0.125
+                }
+            ]
+        },
+        {
+            "process": "normalized-parameters",
+            "accuracy": 0.6757,
+            "direct": [
+                {
+                    "process": "normal-normal",
+                    "accuracy": 0.777
+                },
+                {
+                    "process": "normal-parameters",
+                    "accuracy": 0.75
+                },
+                {
+                    "process": "normalized-normal",
+                    "accuracy": 0.7669
+                }
+            ],
+            "drop": [
+                {
+                    "process": "normal-normal",
+                    "accuracy": 0.125
+                },
+                {
+                    "process": "normal-parameters",
+                    "accuracy": 0.1419
+                },
+                {
+                    "process": "normalized-normal",
+                    "accuracy": 0.1486
+                }
+            ]
+        }
+    ]
+}
